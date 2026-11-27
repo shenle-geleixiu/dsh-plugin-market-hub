@@ -17,7 +17,7 @@
 | 用途 | manifest URL | 形态 | 条目 |
 | --- | --- | --- | --- |
 | **持久来源（推荐，日常用这个）** | `https://dsh-market-hub.netlify.app/catalog-source.json` | Netlify 静态快照 + `_headers` 修正 MIME | 100 条精选 |
-| 完整动态目录（临时隧道，进程停止即失效） | `https://press-florence-pdas-county.trycloudflare.com/catalog-source.json` | `server/preview.mjs` + cloudflared quick tunnel | 480 条，支持 cursor / q / category |
+| 完整动态目录（示例，本次演示用的临时隧道已停止） | `https://<随机名>.trycloudflare.com/catalog-source.json` | `server/preview.mjs` + cloudflared quick tunnel | 480 条，支持 cursor / q / category |
 
 在 DSH 里的添加方式：**社区插件市场 → 来源 → 添加标准来源 → 粘贴上面的 manifest URL → 添加来源 → 选择此来源**。
 添加成功后「发现」页会显示插件卡片，卡片底部保留「来源：DSH Plugin Market Hub」的 provenance。
