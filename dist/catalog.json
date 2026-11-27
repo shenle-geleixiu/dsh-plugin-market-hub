@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "providerId": "io.github.shenle-geleixiu.dsh-market-hub",
   "name": "DSH Plugin Market Hub",
-  "generatedAt": "2026-11-27T05:37:54.324Z",
+  "generatedAt": "2026-11-27T05:48:53.274Z",
   "revision": "sha256:3be69663dd025f52a275aa733a23381ce7c37d3a51c203ecc96595d0ac74b411",
   "origin": "https://dsh-market-hub.netlify.app",
   "query": {
