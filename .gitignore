@@ -10,6 +10,10 @@ node_modules/
 # 调研原始抓取数据（体积大，不入库；结论见 research/markets.md）
 research/raw/
 
+# 本机自动化（Netlify token、刷新日志）
+.secrets/
+logs/
+
 # 本地覆盖
 .env
 .env.local

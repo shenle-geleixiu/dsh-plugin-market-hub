@@ -51,6 +51,11 @@ jobs:
           CATALOG_ORIGIN: ${{ vars.CATALOG_ORIGIN || 'https://example.workers.dev' }}
         run: node scripts/build.mjs --origin "$CATALOG_ORIGIN"
 
+      - name: Build Netlify static snapshot (100 items, Host effective-limit cap)
+        env:
+          NETLIFY_SITE_ORIGIN: ${{ vars.NETLIFY_SITE_ORIGIN || 'https://dsh-market-hub.netlify.app' }}
+        run: node scripts/build-netlify.mjs --origin "$NETLIFY_SITE_ORIGIN" --items 100
+
       - name: Validate contract and business rules
         run: node scripts/validate.mjs
 
@@ -61,13 +66,20 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dist BUILD-REPORT.md
+          git add dist deploy/netlify BUILD-REPORT.md
           if git diff --cached --quiet; then
             echo "catalog unchanged"
           else
             git commit -m "chore: rebuild DSH market catalog"
             git push
           fi
+
+      - name: Deploy to Netlify (skipped when secret is absent)
+        if: ${{ secrets.NETLIFY_AUTH_TOKEN != '' }}
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ vars.NETLIFY_SITE_ID || 'e42c1d51-7784-4094-8774-586f2c54ad95' }}
+        run: node scripts/deploy-netlify.mjs
 
       - name: Upload catalog artifacts
         uses: actions/upload-artifact@v4

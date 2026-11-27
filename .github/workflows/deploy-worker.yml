@@ -32,6 +32,8 @@ concurrency:
 
 jobs:
   deploy:
+    # 没有配置 Cloudflare 凭据时直接跳过，避免每次 push 都留下失败记录
+    if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

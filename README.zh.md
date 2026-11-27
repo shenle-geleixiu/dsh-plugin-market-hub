@@ -44,6 +44,7 @@
 - [数据来源与整合策略](#数据来源与整合策略)
 - [契约实现要点](#契约实现要点)
 - [部署方式](#部署方式)
+- [每天自动刷新（已启用）](#每天自动刷新已启用)
 - [维护与自动化](#维护与自动化)
 - [安全边界](#安全边界)
 - [已知限制](#已知限制)
@@ -383,6 +384,48 @@ GitHub Pages / `raw.githubusercontent.com` 仍然不行：无扩展名文件的 
 但如果目标用户在中国大陆直连，`*.workers.dev` 的 DNS 经常被污染（本项目实测解析到境外无关 IP），
 DSH Host 的受限 HTTP client 不走系统代理，会直接连不上——这种环境下请优先用方式 C（Netlify）
 或用自有域名 + Cloudflare 自定义域名。
+
+## 每天自动刷新（已启用）
+
+本仓库在维护者机器上注册了一个 Windows 计划任务，每天 **12:05** 自动完成：
+
+1. `git pull` 拉取仓库最新代码；
+2. `node scripts/build.mjs` 重新抓取上游（1024Store / dshfind / npm / format-1 索引）并重建 480 条目录；
+3. `node scripts/build-netlify.mjs` 生成 100 条静态快照 `deploy/netlify/`；
+4. `node scripts/validate.mjs` 做契约与业务校验；
+5. `node scripts/deploy-netlify.mjs` 通过 Netlify API 发布到 `https://dsh-market-hub.netlify.app`；
+6. 有新变化时 `git commit` + `git push` 回 GitHub。
+
+| 组件 | 位置 / 命令 |
+| --- | --- |
+| 计划任务 | `DSH-Market-Hub-Daily-Refresh`（`schtasks /query /tn DSH-Market-Hub-Daily-Refresh`） |
+| 主脚本 | `scripts/automation/daily-refresh.ps1`（参数：`-SkipBuild` / `-SkipDeploy` / `-SkipGit` / `-Origin` / `-Items`） |
+| 任务注册 | `scripts/automation/install-task.ps1`（换机器时重跑一次即可） |
+| Netlify 部署 | `scripts/deploy-netlify.mjs`（只依赖 Node 内置能力，手写 zip，不需要 CLI） |
+| Netlify token | `<repo>/.secrets/netlify-token.txt`（已在 `.gitignore`，本机文件权限请自行收紧；token 选的是“No expiration”） |
+| 日志 | `<repo>/logs/refresh-*.log` 与 `%LOCALAPPDATA%\DSHMarketHub\refresh.log` |
+
+手动跑一次：
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/automation/daily-refresh.ps1
+# 只部署当前 deploy/netlify：
+$env:NETLIFY_AUTH_TOKEN = (Get-Content .secrets/netlify-token.txt -Raw).Trim()
+node scripts/deploy-netlify.mjs
+```
+
+> 注意：Windows 计划任务要求机器在 12:05 处于开机状态才会执行（可以在任务计划程序里勾选“错过计划开始后立即运行”）。
+> Netlify token 只存在本机，不入库、不进 CI；如果 token 泄漏，去 Netlify → User settings → Applications → Personal access tokens 撤销即可。
+
+### GitHub Actions（当前被账号计费锁定）
+
+仓库里保留了两条工作流，但**该 GitHub 账号目前被 GitHub 计费锁定**，Actions 任务无法启动
+（运行页提示 "The job was not started because your account is locked due to a billing issue"）。
+去 GitHub Settings → Billing 处理后即可恢复；恢复后：
+
+- `build-catalog`：每天 03:17 UTC 重建目录、生成 Netlify 快照、校验、提交回仓库；若设置了
+  `secrets.NETLIFY_AUTH_TOKEN` 与 `vars.NETLIFY_SITE_ID`，还会自动部署到 Netlify；
+- `deploy-worker`：没有 `secrets.CLOUDFLARE_API_TOKEN` 时自动跳过（不会刷失败记录）。
 
 ## 维护与自动化
 
