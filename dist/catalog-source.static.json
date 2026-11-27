@@ -3,15 +3,15 @@
   "providerId": "io.github.shenle-geleixiu.dsh-market-hub",
   "name": "DSH Plugin Market Hub（静态快照）",
   "description": "GitHub Pages / 静态托管可用的降级只读快照：只提供首 50 条，不支持搜索、筛选与分页。",
-  "homepage": "https://example.workers.dev/",
+  "homepage": "https://dsh-market-hub.netlify.app/",
   "attribution": {
     "name": "dsh-market-hub",
-    "url": "https://example.workers.dev/",
+    "url": "https://dsh-market-hub.netlify.app/",
     "notice": "静态快照仅含首页条目；完整目录请使用 Cloudflare Worker 或 server/preview.mjs 动态服务。"
   },
   "transport": {
     "kind": "https-json",
-    "endpoint": "https://example.workers.dev/v1/plugins",
+    "endpoint": "https://dsh-market-hub.netlify.app/v1/plugins",
     "method": "GET"
   },
   "query": {

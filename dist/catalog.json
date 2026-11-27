@@ -2,9 +2,9 @@
   "schemaVersion": "1.0.0",
   "providerId": "io.github.shenle-geleixiu.dsh-market-hub",
   "name": "DSH Plugin Market Hub",
-  "generatedAt": "2026-11-27T05:08:06.775Z",
-  "revision": "sha256:5f49ddbafd8b2d2132c86af674626f8c6d7a62a170d4d561719eb668b50a6445",
-  "origin": "https://example.workers.dev",
+  "generatedAt": "2026-11-27T05:37:54.324Z",
+  "revision": "sha256:3be69663dd025f52a275aa733a23381ce7c37d3a51c203ecc96595d0ac74b411",
+  "origin": "https://dsh-market-hub.netlify.app",
   "query": {
     "supported": [
       "q",
@@ -256,7 +256,7 @@
       "priority": 82,
       "stats": {
         "installs": 188,
-        "stars": 7483,
+        "stars": 7484,
         "npmWeekly": 36951
       },
       "official": false,
@@ -285,7 +285,7 @@
         "developer-tools",
         "floating-widget"
       ],
-      "updatedAt": "2026-11-27T03:19:21.000Z",
+      "updatedAt": "2026-11-27T04:36:30.000Z",
       "id": "npm:dsh-whale-widget",
       "score": 1237.68
     },
@@ -308,7 +308,7 @@
       "priority": 80,
       "stats": {
         "installs": 91,
-        "stars": 5542,
+        "stars": 5543,
         "npmWeekly": 111814
       },
       "official": false,
@@ -338,7 +338,7 @@
         "cordis-plugin",
         "dsh-external"
       ],
-      "updatedAt": "2026-11-27T03:46:29.000Z",
+      "updatedAt": "2026-11-27T04:46:04.000Z",
       "id": "npm:dsh-context",
       "score": 1235.74
     },
@@ -359,7 +359,7 @@
       "priority": 86,
       "stats": {
         "installs": 167,
-        "stars": 5357,
+        "stars": 5358,
         "npmWeekly": 74943
       },
       "official": false,
@@ -381,7 +381,7 @@
         "dsh-better-sidebar",
         "sidebar"
       ],
-      "updatedAt": "2026-11-27T04:21:59.000Z",
+      "updatedAt": "2026-11-27T04:42:07.000Z",
       "id": "npm:dsh-better-sidebar",
       "score": 1230.9
     },
@@ -589,7 +589,7 @@
       "priority": 80,
       "stats": {
         "installs": 504,
-        "stars": 42887,
+        "stars": 42888,
         "npmWeekly": 9304
       },
       "official": false,
@@ -618,7 +618,7 @@
         "auto-recall",
         "auto-capture"
       ],
-      "updatedAt": "2026-11-27T04:35:40.000Z",
+      "updatedAt": "2026-11-27T04:43:10.000Z",
       "id": "npm:@openviking/dsh-memory-plugin",
       "score": 1226.94
     },
@@ -700,7 +700,7 @@
       "priority": 76,
       "stats": {
         "installs": 378,
-        "stars": 100661,
+        "stars": 100663,
         "npmWeekly": 13185
       },
       "official": false,
@@ -726,7 +726,7 @@
         "agent-skill",
         "architecture-diagram"
       ],
-      "updatedAt": "2026-11-27T04:35:34.000Z",
+      "updatedAt": "2026-11-27T04:53:58.000Z",
       "id": "npm:@tt-a1i/archify-dsh",
       "score": 1224.76
     },
@@ -935,7 +935,7 @@
       "priority": 70,
       "stats": {
         "installs": 53,
-        "stars": 8251,
+        "stars": 8254,
         "npmWeekly": 24824
       },
       "official": false,
@@ -967,7 +967,7 @@
         "liquid-glass",
         "webgl"
       ],
-      "updatedAt": "2026-11-27T04:25:52.000Z",
+      "updatedAt": "2026-11-27T04:52:23.000Z",
       "id": "npm:dsh-plugin-wallpaper-engine",
       "score": 1219.07
     },
@@ -1229,7 +1229,7 @@
       },
       "description": "Google Antigravity (agy CLI) models for DSH — streaming chat with Gemini/Claude/GPT-OSS subscriptions, native tool cards, thinking turns, and in-GUI Google… ｜ 将 Google Antigravity (agy CLI) 接入 DSH：无 API Key 使用 Gemini/Claude/GPT-OSS 订阅模型，支持流式对话、原生工具卡片、思考轮次注记及 Web 界面 Google OAuth 扫码登录。",
       "homepage": "https://github.com/amlyczz/dsh-agy-link",
-      "latestVersion": "0.6.102",
+      "latestVersion": "0.6.103",
       "license": "MIT",
       "publisher": {
         "name": "amlyczz",
@@ -1243,7 +1243,7 @@
         "agy",
         "gemini"
       ],
-      "updatedAt": "2026-11-27T03:43:13.774Z",
+      "updatedAt": "2026-11-27T05:12:25.245Z",
       "id": "npm:dsh-agy-link",
       "score": 1213.59
     },
@@ -2813,7 +2813,7 @@
       },
       "description": "Honest merge of two community plugins into one calmer display: the streaming reading view from dsh-better-display (fork) and the message rail from… ｜ 诚实说明：将两个社区插件合并为一个更安静的显示层——流式阅读视图来自 dsh-better-display（fork），消息轨道来自 dsh-tidychat。为主题爱好者把思考正文与工具调用输出包裹进半透明消息泡泡框，避免文字直接铺在复杂壁纸或皮肤上难以分辨。已在 DSH 0.1.0-0.2.0 各 rc…",
       "homepage": "https://github.com/drscrewdriver/dsh-tidy-display",
-      "latestVersion": "0.6.6",
+      "latestVersion": "0.6.7",
       "license": "MIT",
       "publisher": {
         "name": "drscrewdriver",
@@ -2829,7 +2829,7 @@
         "streaming",
         "accessibility"
       ],
-      "updatedAt": "2026-11-27T03:47:56.918Z",
+      "updatedAt": "2026-11-27T05:14:54.761Z",
       "id": "npm:dsh-tidy-display",
       "score": 1169.23
     },
@@ -3279,7 +3279,7 @@
       },
       "description": "DSH 技能市场与 MCP 连接器市场：浏览实时技能源，一键安装 SKILL.md 技能与 MCP 连接器，装完即刻可用、无需重启。SKILL & MCP marketplace for DeepSeek Harness — browse live sources, install skills and MCP connectors, effective immediately.",
       "homepage": "https://github.com/kuailexiaozixin/dsh-skill-mcp-market",
-      "latestVersion": "0.5.181",
+      "latestVersion": "0.5.182",
       "license": "MIT",
       "publisher": {
         "name": "kuailexiaozixin",
@@ -3299,7 +3299,7 @@
         "browse.sh",
         "clawhub"
       ],
-      "updatedAt": "2026-11-27T01:44:29.664Z",
+      "updatedAt": "2026-11-27T05:14:23.998Z",
       "id": "npm:dsh-skill-mcp-market",
       "score": 1156.66
     },
@@ -4163,7 +4163,7 @@
       "priority": 0,
       "stats": {
         "installs": 67,
-        "stars": 1307,
+        "stars": 1306,
         "npmWeekly": 13225
       },
       "official": false,
@@ -4195,7 +4195,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-11-27T02:25:12.000Z",
+      "updatedAt": "2026-11-27T04:51:38.000Z",
       "id": "npm:dsh-vision-router",
       "score": 131.88
     },
@@ -4374,7 +4374,7 @@
       "priority": 0,
       "stats": {
         "installs": 271,
-        "stars": 63732,
+        "stars": 63737,
         "npmWeekly": 26498
       },
       "official": false,
@@ -4392,7 +4392,7 @@
         "name": "vectorize-io",
         "url": "https://github.com/vectorize-io"
       },
-      "updatedAt": "2026-11-27T04:33:20.000Z",
+      "updatedAt": "2026-11-27T04:58:43.000Z",
       "id": "npm:@vectorize-io/hindsight-coding-agents",
       "score": 124.75
     },
@@ -4932,7 +4932,7 @@
       "priority": 0,
       "stats": {
         "installs": 8,
-        "stars": 387,
+        "stars": 388,
         "npmWeekly": 5067
       },
       "official": false,
@@ -4972,7 +4972,7 @@
         "config-manager",
         "cli"
       ],
-      "updatedAt": "2026-11-26T13:22:44.000Z",
+      "updatedAt": "2026-11-27T04:57:18.000Z",
       "id": "npm:dsh-config-manager",
       "score": 117.13
     },
@@ -5452,42 +5452,6 @@
       "score": 112.92
     },
     {
-      "name": "dsh-plugin-manager",
-      "displayName": "Plugin Manager",
-      "summary": "Manages client-side plugins for DeepSeek Harness, allowing users to install, enable, or remove extensions easily.",
-      "categories": [
-        "devtools"
-      ],
-      "sources": [
-        "1024store"
-      ],
-      "curated": false,
-      "priority": 0,
-      "stats": {
-        "installs": 68,
-        "stars": 10658,
-        "npmWeekly": 14085
-      },
-      "official": false,
-      "featured": false,
-      "package": {
-        "registry": "npm",
-        "name": "@linxin666/dsh-client-ui-plugin-manager"
-      },
-      "repository": {
-        "url": "https://github.com/zhu1090093659/dsh-web",
-        "subdirectory": "packages/dsh-plugin-manager"
-      },
-      "description": "Manages client-side plugins for DeepSeek Harness, allowing users to install, enable, or remove extensions easily. ｜ 管理DeepSeek Harness客户端插件，支持用户轻松安装、启用或移除扩展。",
-      "publisher": {
-        "name": "zhu1090093659",
-        "url": "https://github.com/zhu1090093659"
-      },
-      "updatedAt": "2026-11-27T03:00:27.000Z",
-      "id": "npm:@linxin666/dsh-client-ui-plugin-manager",
-      "score": 112.72
-    },
-    {
       "name": "dsh-status-rotator",
       "displayName": "Status Rotator",
       "summary": "将 DSH Web 默认的 Deep Diving.../深度求索中... 换成：1379 条梗 · 打字机特效 · 昼夜渐变 · 弹幕 · 5 套外观主题 · 四个鲸尾动作,14 个词库包可编辑 | Custom phrases, typewriter, day/night gradients, danmaku, themes & whale-tail motion for the DSH status line (1379 phrases, 14 packs).",
@@ -5532,6 +5496,42 @@
       "updatedAt": "2026-11-27T03:41:24.000Z",
       "id": "npm:dsh-status-rotator",
       "score": 112.61
+    },
+    {
+      "name": "dsh-plugin-manager",
+      "displayName": "Plugin Manager",
+      "summary": "Manages client-side plugins for DeepSeek Harness, allowing users to install, enable, or remove extensions easily.",
+      "categories": [
+        "devtools"
+      ],
+      "sources": [
+        "1024store"
+      ],
+      "curated": false,
+      "priority": 0,
+      "stats": {
+        "installs": 68,
+        "stars": 10658,
+        "npmWeekly": 13448
+      },
+      "official": false,
+      "featured": false,
+      "package": {
+        "registry": "npm",
+        "name": "@linxin666/dsh-client-ui-plugin-manager"
+      },
+      "repository": {
+        "url": "https://github.com/zhu1090093659/dsh-web",
+        "subdirectory": "packages/dsh-plugin-manager"
+      },
+      "description": "Manages client-side plugins for DeepSeek Harness, allowing users to install, enable, or remove extensions easily. ｜ 管理DeepSeek Harness客户端插件，支持用户轻松安装、启用或移除扩展。",
+      "publisher": {
+        "name": "zhu1090093659",
+        "url": "https://github.com/zhu1090093659"
+      },
+      "updatedAt": "2026-11-27T03:00:27.000Z",
+      "id": "npm:@linxin666/dsh-client-ui-plugin-manager",
+      "score": 112.56
     },
     {
       "name": "dsh-memory-meow",
@@ -5755,7 +5755,7 @@
       "priority": 0,
       "stats": {
         "installs": 7,
-        "stars": 12520,
+        "stars": 12521,
         "npmWeekly": 3344
       },
       "official": false,
@@ -5785,7 +5785,7 @@
         "deepseek-harness",
         "dsh-plugin"
       ],
-      "updatedAt": "2026-11-26T22:14:50.000Z",
+      "updatedAt": "2026-11-27T04:45:59.000Z",
       "id": "npm:@memtensor/memos-local-plugin",
       "score": 110.71
     },
@@ -6055,7 +6055,7 @@
       "priority": 0,
       "stats": {
         "installs": 97,
-        "stars": 38320,
+        "stars": 38322,
         "npmWeekly": 1765
       },
       "official": false,
@@ -6073,7 +6073,7 @@
         "name": "Tencent",
         "url": "https://github.com/Tencent"
       },
-      "updatedAt": "2026-11-27T04:31:24.000Z",
+      "updatedAt": "2026-11-27T04:52:05.000Z",
       "id": "npm:@wxg-prc-cpg/dsh-weknora",
       "score": 109.81
     },
@@ -6186,7 +6186,7 @@
       "stats": {
         "installs": 24,
         "stars": 10658,
-        "npmWeekly": 13672
+        "npmWeekly": 13037
       },
       "official": false,
       "featured": false,
@@ -6205,7 +6205,7 @@
       },
       "updatedAt": "2026-11-27T03:00:27.000Z",
       "id": "npm:@linxin666/dsh-session-archive",
-      "score": 108.2
+      "score": 108.04
     },
     {
       "name": "blender",
@@ -7121,42 +7121,6 @@
       "score": 104.54
     },
     {
-      "name": "dsh-i18n",
-      "displayName": "I18n",
-      "summary": "Provides internationalization utilities for the DeepSeek Harness web plugin ecosystem, supporting translations across the workshop.",
-      "categories": [
-        "devtools"
-      ],
-      "sources": [
-        "1024store"
-      ],
-      "curated": false,
-      "priority": 0,
-      "stats": {
-        "installs": 10,
-        "stars": 10658,
-        "npmWeekly": 12973
-      },
-      "official": false,
-      "featured": false,
-      "package": {
-        "registry": "npm",
-        "name": "@linxin666/dsh-i18n"
-      },
-      "repository": {
-        "url": "https://github.com/zhu1090093659/dsh-web",
-        "subdirectory": "packages/dsh-i18n"
-      },
-      "description": "Provides internationalization utilities for the DeepSeek Harness web plugin ecosystem, supporting translations across the workshop. ｜ 为插件生态提供国际化与翻译支持，方便多语言界面开发。",
-      "publisher": {
-        "name": "zhu1090093659",
-        "url": "https://github.com/zhu1090093659"
-      },
-      "updatedAt": "2026-11-27T03:00:27.000Z",
-      "id": "npm:@linxin666/dsh-i18n",
-      "score": 104.46
-    },
-    {
       "name": "dsh-fish-soul",
       "displayName": "Fish Soul",
       "summary": "鱼 · 人格、按人记忆（可纠正、有印象、能导入旧聊天记录）、日程自走与主动开口，直连 SnowLuma 收发 QQ（群里会自己插话），B站 / 抖音小号私信与自己刷视频；按功能选模型并统计用量花费，能听会说 QQ 语音、收藏表情包、学群里的梗，可选上网查；心情影响说话、去 AI 味、每个群的设定、按聊天选模型、每晚写日记、每周记忆存档与可选周记（DSH 插件，单角色 feiyu ，v0.18.23）",
@@ -7226,7 +7190,7 @@
       "priority": 0,
       "stats": {
         "installs": 2,
-        "stars": 772,
+        "stars": 773,
         "npmWeekly": 10353
       },
       "official": false,
@@ -7247,9 +7211,9 @@
       "keywords": [
         "dsh-plugin-market"
       ],
-      "updatedAt": "2026-11-27T04:30:25.000Z",
+      "updatedAt": "2026-11-27T04:47:16.000Z",
       "id": "npm:dsh-synapse",
-      "score": 104.33
+      "score": 104.34
     },
     {
       "name": "dsh-commandcode-provider",
@@ -7300,6 +7264,42 @@
       "updatedAt": "2026-11-26T10:57:33.000Z",
       "id": "npm:@mars-sea/dsh-commandcode-provider",
       "score": 104.32
+    },
+    {
+      "name": "dsh-i18n",
+      "displayName": "I18n",
+      "summary": "Provides internationalization utilities for the DeepSeek Harness web plugin ecosystem, supporting translations across the workshop.",
+      "categories": [
+        "devtools"
+      ],
+      "sources": [
+        "1024store"
+      ],
+      "curated": false,
+      "priority": 0,
+      "stats": {
+        "installs": 10,
+        "stars": 10658,
+        "npmWeekly": 12394
+      },
+      "official": false,
+      "featured": false,
+      "package": {
+        "registry": "npm",
+        "name": "@linxin666/dsh-i18n"
+      },
+      "repository": {
+        "url": "https://github.com/zhu1090093659/dsh-web",
+        "subdirectory": "packages/dsh-i18n"
+      },
+      "description": "Provides internationalization utilities for the DeepSeek Harness web plugin ecosystem, supporting translations across the workshop. ｜ 为插件生态提供国际化与翻译支持，方便多语言界面开发。",
+      "publisher": {
+        "name": "zhu1090093659",
+        "url": "https://github.com/zhu1090093659"
+      },
+      "updatedAt": "2026-11-27T03:00:27.000Z",
+      "id": "npm:@linxin666/dsh-i18n",
+      "score": 104.3
     },
     {
       "name": "@momasiku/dsh-pilot",
@@ -8435,7 +8435,7 @@
       "priority": 0,
       "stats": {
         "installs": 81,
-        "stars": 36924,
+        "stars": 36926,
         "npmWeekly": 88
       },
       "official": false,
@@ -8453,7 +8453,7 @@
         "name": "anywhere-labs",
         "url": "https://github.com/anywhere-labs"
       },
-      "updatedAt": "2026-11-27T04:07:58.000Z",
+      "updatedAt": "2026-11-27T04:45:06.000Z",
       "id": "npm:dsh-plugin-desktop",
       "score": 98.57
     },
@@ -8857,7 +8857,7 @@
       "priority": 0,
       "stats": {
         "installs": 67,
-        "stars": 46135,
+        "stars": 46136,
         "npmWeekly": 61
       },
       "official": false,
@@ -8875,7 +8875,7 @@
         "name": "reactive-resume",
         "url": "https://github.com/reactive-resume"
       },
-      "updatedAt": "2026-11-27T01:02:28.000Z",
+      "updatedAt": "2026-11-27T04:41:12.000Z",
       "id": "npm:dsh-plugin-reactive-resume",
       "score": 96.98
     },
@@ -10704,7 +10704,7 @@
       },
       "description": "Layered memory for DSH whose agent-facing surface is 10 tools: high-privilege writes (memory_add, memory_delete, memory_import), rumination controls… ｜ 分层记忆插件，面向 Agent 暴露 10 个工具：高权限写入（memory_add / memory_delete / memory_import）、反刍控制（memory_ruminate / _cancel / _status）与记忆图谱（memory_search_graph /…",
       "homepage": "https://github.com/drscrewdriver/dsh-prime-memory",
-      "latestVersion": "0.29.4",
+      "latestVersion": "0.29.5",
       "license": "MIT",
       "publisher": {
         "name": "drscrewdriver",
@@ -10717,7 +10717,7 @@
         "agent-memory",
         "cordis-plugin"
       ],
-      "updatedAt": "2026-11-26T17:51:59.570Z",
+      "updatedAt": "2026-11-27T05:21:54.310Z",
       "id": "npm:dsh-prime-memory",
       "score": 92.12
     },
@@ -11116,6 +11116,53 @@
       "updatedAt": "2026-11-24T06:30:51.000Z",
       "id": "npm:dsh-deepread",
       "score": 91.5
+    },
+    {
+      "name": "dsh-douyin-browser-local",
+      "displayName": "Douyin Browser Local",
+      "summary": "Autonomous Douyin assistant: browses the web version in Edge, samples video frames for the model, tracks interest/persona and writes daily Markdown reports.",
+      "categories": [
+        "memory",
+        "productivity"
+      ],
+      "sources": [
+        "npm-search",
+        "dsh-so"
+      ],
+      "curated": false,
+      "priority": 0,
+      "stats": {
+        "stars": 106,
+        "npmWeekly": 3473
+      },
+      "official": false,
+      "featured": false,
+      "package": {
+        "registry": "npm",
+        "name": "dsh-douyin-browser-local"
+      },
+      "repository": {
+        "url": "https://github.com/lockybee/dsh-douyin-agent"
+      },
+      "description": "Autonomous Douyin assistant: browses the web version in Edge, samples video frames for the model, tracks interest/persona and writes daily Markdown reports. ｜ DSH 抖音助手：在 Edge 中自主浏览电脑版抖音，采样画面交给模型，积累兴趣与人格并生成观看日报。",
+      "homepage": "https://github.com/LockyBee/dsh-douyin-agent",
+      "latestVersion": "1.5.0",
+      "license": "MIT",
+      "publisher": {
+        "name": "lockybee",
+        "url": "https://github.com/lockybee"
+      },
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "douyin",
+        "browser-automation",
+        "persona",
+        "local-memory"
+      ],
+      "updatedAt": "2026-11-27T05:33:07.043Z",
+      "id": "npm:dsh-douyin-browser-local",
+      "score": 91.47
     },
     {
       "name": "dsh-engramory",
@@ -12014,53 +12061,6 @@
       "updatedAt": "2026-11-27T04:22:49.000Z",
       "id": "npm:deepseek-ippt",
       "score": 89.77
-    },
-    {
-      "name": "dsh-douyin-browser-local",
-      "displayName": "Douyin Browser Local",
-      "summary": "Autonomous Douyin assistant: browses the web version in Edge, samples video frames for the model, tracks interest/persona and writes daily Markdown reports.",
-      "categories": [
-        "memory",
-        "productivity"
-      ],
-      "sources": [
-        "npm-search",
-        "dsh-so"
-      ],
-      "curated": false,
-      "priority": 0,
-      "stats": {
-        "stars": 106,
-        "npmWeekly": 4952
-      },
-      "official": false,
-      "featured": false,
-      "package": {
-        "registry": "npm",
-        "name": "dsh-douyin-browser-local"
-      },
-      "repository": {
-        "url": "https://github.com/lockybee/dsh-douyin-agent"
-      },
-      "description": "Autonomous Douyin assistant: browses the web version in Edge, samples video frames for the model, tracks interest/persona and writes daily Markdown reports. ｜ DSH 抖音助手：在 Edge 中自主浏览电脑版抖音，采样画面交给模型，积累兴趣与人格并生成观看日报。",
-      "homepage": "https://github.com/LockyBee/dsh-douyin-agent",
-      "latestVersion": "1.4.7",
-      "license": "MIT",
-      "publisher": {
-        "name": "lockybee",
-        "url": "https://github.com/lockybee"
-      },
-      "keywords": [
-        "dsh-plugin",
-        "deepseek-harness",
-        "douyin",
-        "browser-automation",
-        "persona",
-        "local-memory"
-      ],
-      "updatedAt": "2026-11-12T14:40:31.924Z",
-      "id": "npm:dsh-douyin-browser-local",
-      "score": 89.71
     },
     {
       "name": "dsh-thinking-effort",
@@ -13297,7 +13297,7 @@
       },
       "description": "Free TokenBank GLM models in one click: register for a free API key with a $5 credit, models go straight into the model list with protocol and capabilities… ｜ 一键用上 TokenBank 免费模型：注册领免费 API Key 送 $5 体验金，模型直接进模型列表（协议与能力自动配置）；自带余额、每日签到、密钥托管（闲置临时额度转永久余额，带上游探活）与人民币充值（支付宝）。无需自建中转。",
       "homepage": "https://github.com/skillpie/dsh-plugins",
-      "latestVersion": "0.2.3",
+      "latestVersion": "0.2.4",
       "license": "MIT",
       "publisher": {
         "name": "skillpie",
@@ -13309,7 +13309,7 @@
         "dsh-plugin",
         "tokenbank"
       ],
-      "updatedAt": "2026-11-27T04:02:31.413Z",
+      "updatedAt": "2026-11-27T05:10:15.261Z",
       "id": "npm:dsh-tokenbank",
       "score": 87.03
     },
@@ -14096,7 +14096,7 @@
       },
       "description": "Folds the sidebar's add-on panel rows (schedules, agent teams, plugin market, context pages, …) under the shipped \"More\" row: a 28x28 chevron toggle on that… ｜ 把侧边栏的加项面板行（自动化任务、agent 团队、插件市场、上下文页等）收进宿主「更多」行：在该行挂一个 28x28 箭头按钮，点一下把它们收成一行、再点复原；折叠状态按窗口持久化，保持可见的行用逐行开关从当前侧边栏实时枚举后选择，被管理行的图标与文字还能切换左/中/右对齐。纯 client 插件：只新增…",
       "homepage": "https://github.com/drscrewdriver/dsh-sidebar-fold",
-      "latestVersion": "0.1.16",
+      "latestVersion": "0.1.17",
       "license": "MIT",
       "publisher": {
         "name": "drscrewdriver",
@@ -14111,7 +14111,7 @@
         "ui",
         "align"
       ],
-      "updatedAt": "2026-11-27T03:54:03.401Z",
+      "updatedAt": "2026-11-27T05:34:21.602Z",
       "id": "npm:dsh-sidebar-fold",
       "score": 83.71
     },
@@ -14845,6 +14845,45 @@
       "score": 82.46
     },
     {
+      "name": "dsh-inline-media-viewer-plugin",
+      "displayName": "Inline Media Viewer Plugin",
+      "summary": "Renders image, video, and audio paths and URLs from DSH conversations inline, with workspace-confined local reads and an optional ComfyUI proxy.",
+      "categories": [
+        "ui",
+        "productivity"
+      ],
+      "sources": [
+        "1024store",
+        "dsh-plugin-catalog"
+      ],
+      "curated": false,
+      "priority": 0,
+      "stats": {
+        "installs": 1,
+        "stars": 4,
+        "npmWeekly": 735
+      },
+      "official": false,
+      "featured": false,
+      "package": {
+        "registry": "npm",
+        "name": "@wisdoverse/dsh-inline-media-viewer"
+      },
+      "repository": {
+        "url": "https://github.com/wisdoverse/dsh-inline-media-viewer-plugin"
+      },
+      "description": "Renders image, video, and audio paths and URLs from DSH conversations inline, with workspace-confined local reads and an optional ComfyUI proxy. ｜ 在 DSH 对话中内联显示图像、视频和音频路径及 URL，并提供工作区受限的本地读取与可选的 ComfyUI 代理。",
+      "homepage": "https://awesome-dsh-plugin.com/p/Wisdoverse/dsh-inline-media-viewer-plugin/",
+      "latestVersion": "1.0.16",
+      "publisher": {
+        "name": "Wisdoverse",
+        "url": "https://github.com/Wisdoverse"
+      },
+      "updatedAt": "2026-11-25T16:41:54.000Z",
+      "id": "npm:@wisdoverse/dsh-inline-media-viewer",
+      "score": 82.44
+    },
+    {
       "name": "dsh-go-exam-helper",
       "displayName": "GO Exam Helper",
       "summary": "Works in both DSH Go (native phone app) and the DSH Web UI: watches the quiz screen and pushes each answer as a heads-up notification, using an optional local…",
@@ -15297,45 +15336,6 @@
       "updatedAt": "2026-11-14T14:14:21.000Z",
       "id": "npm:dsh-auto-collapse",
       "score": 81.85
-    },
-    {
-      "name": "dsh-inline-media-viewer-plugin",
-      "displayName": "Inline Media Viewer Plugin",
-      "summary": "Renders image, video, and audio paths and URLs from DSH conversations inline, with workspace-confined local reads and an optional ComfyUI proxy.",
-      "categories": [
-        "ui",
-        "productivity"
-      ],
-      "sources": [
-        "1024store",
-        "dsh-plugin-catalog"
-      ],
-      "curated": false,
-      "priority": 0,
-      "stats": {
-        "installs": 1,
-        "stars": 4,
-        "npmWeekly": 606
-      },
-      "official": false,
-      "featured": false,
-      "package": {
-        "registry": "npm",
-        "name": "@wisdoverse/dsh-inline-media-viewer"
-      },
-      "repository": {
-        "url": "https://github.com/wisdoverse/dsh-inline-media-viewer-plugin"
-      },
-      "description": "Renders image, video, and audio paths and URLs from DSH conversations inline, with workspace-confined local reads and an optional ComfyUI proxy. ｜ 在 DSH 对话中内联显示图像、视频和音频路径及 URL，并提供工作区受限的本地读取与可选的 ComfyUI 代理。",
-      "homepage": "https://awesome-dsh-plugin.com/p/Wisdoverse/dsh-inline-media-viewer-plugin/",
-      "latestVersion": "1.0.16",
-      "publisher": {
-        "name": "Wisdoverse",
-        "url": "https://github.com/Wisdoverse"
-      },
-      "updatedAt": "2026-11-25T16:41:54.000Z",
-      "id": "npm:@wisdoverse/dsh-inline-media-viewer",
-      "score": 81.77
     },
     {
       "name": "dsh-roost",
@@ -18168,7 +18168,7 @@
       "priority": 0,
       "stats": {
         "installs": 14,
-        "stars": 1456
+        "stars": 1457
       },
       "official": false,
       "featured": false,
@@ -18189,7 +18189,7 @@
         "awsome-coding-plugin",
         "baseline-first"
       ],
-      "updatedAt": "2026-11-27T02:14:16.000Z",
+      "updatedAt": "2026-11-27T04:44:38.000Z",
       "id": "repo:github.com/ganyuanran/aegis",
       "score": 54.58
     },

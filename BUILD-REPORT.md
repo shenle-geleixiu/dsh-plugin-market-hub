@@ -6,14 +6,14 @@
 
 | 项目 | 值 |
 | --- | --- |
-| 构建时间 | 2026-11-27T05:08:06.775Z |
+| 构建时间 | 2026-11-27T05:37:54.324Z |
 | providerId | io.github.shenle-geleixiu.dsh-market-hub |
-| 目录 revision | sha256:5f49ddbafd8b2d2132c86af674626f8c6d7a62a170d4d561719eb668b50a6445 |
-| manifest endpoint origin | https://example.workers.dev |
+| 目录 revision | sha256:3be69663dd025f52a275aa733a23381ce7c37d3a51c203ecc96595d0ac74b411 |
+| manifest endpoint origin | https://dsh-market-hub.netlify.app |
 | 最终条目数 | **480**（目标 480，允许区间 200–600） |
 | 精选固定条目 | 80 |
 | 目录分类数 | 9 |
-| 构建耗时 | 84.5 s |
+| 构建耗时 | 90.4 s |
 | Node 版本 | v26.7.0 |
 | 抓取模式 | 在线抓取 |
 
@@ -23,8 +23,8 @@
 | --- | --- |
 | dist/catalog.json | 684.8 KiB |
 | dist/catalog.mjs | 515.1 KiB |
-| dist/catalog-source.json | 866 B |
-| dist/catalog-source.static.json | 778 B |
+| dist/catalog-source.json | 887 B |
+| dist/catalog-source.static.json | 799 B |
 | dist/v1/plugins | 68.3 KiB |
 | dist/_headers | 416 B |
 | dist/worker.bundle.mjs | 531.7 KiB |
@@ -41,12 +41,12 @@
 
 | 来源 | 名称 | 状态 | 请求数 | 原始条目 | 归一化条目 | 跳过 | 最终命中 | 独占 | 耗时 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| curated | 人工精选清单 | ok | 91 | 0 | 92 | 0 | 80 | 80 | 37.8 s |
-| 1024store | DSH 1024Store | ok | 4 | 800 | 800 | 0 | 240 | 204 | 9.5 s |
-| dshfind | dshfind | ok | 6 | 600 | 600 | 0 | 67 | 53 | 9.1 s |
-| npm-search | npm registry 搜索 | ok | 4 | 1000 | 999 | 1 | 214 | 91 | 7.8 s |
-| dsh-so | dsh.so 市场索引 | ok | 1 | 15776 | 15776 | 0 | 237 | 20 | 13.4 s |
-| dsh-plugin-catalog | dsh-plugin-catalog 索引 | ok | 1 | 6974 | 6974 | 0 | 127 | 32 | 6.5 s |
+| curated | 人工精选清单 | ok | 91 | 0 | 92 | 0 | 80 | 80 | 37.4 s |
+| 1024store | DSH 1024Store | ok | 4 | 800 | 800 | 0 | 240 | 204 | 11.3 s |
+| dshfind | dshfind | ok | 6 | 600 | 600 | 0 | 67 | 53 | 8.8 s |
+| npm-search | npm registry 搜索 | ok | 4 | 1000 | 999 | 1 | 214 | 91 | 10.0 s |
+| dsh-so | dsh.so 市场索引 | ok | 1 | 15776 | 15776 | 0 | 237 | 20 | 13.7 s |
+| dsh-plugin-catalog | dsh-plugin-catalog 索引 | ok | 1 | 6974 | 6974 | 0 | 127 | 32 | 8.9 s |
 
 「最终命中」表示最终目录里至少带该来源标记的条目数（多来源条目会重复计数），「独占」按精选 > 1024Store > dshfind > npm-search 的优先级取主来源。
 
@@ -81,9 +81,9 @@
 ## 抓取细节与错误
 
 - curated：文件：data/curated.json 35 条，research/curated-plugins.json 57 条。npm latest 刷新：91 成功 / 0 失败。
-- 1024store：分页：第1页 200 条，第2页 200 条，第3页 200 条，第4页 200 条（上游声明共 14228 条）。
+- 1024store：分页：第1页 200 条，第2页 200 条，第3页 200 条，第4页 200 条（上游声明共 14229 条）。
 - dshfind：查询：MCP=100/1024，记忆=100/911，技能=100/1357，主题=100/571，工作流=100/292，插件=100/8239。
-- npm-search：查询：keywords:dsh-plugin=250/17676，keywords:deepseek-harness=250/19812，keywords:dsh=250/20159，官方 @deepseek-ai 系列=250/213828。
+- npm-search：查询：keywords:dsh-plugin=250/17680，keywords:deepseek-harness=250/19817，keywords:dsh=250/20161，官方 @deepseek-ai 系列=250/213839。
 - dsh-so：分页：第1页 15776 条（上游声明共 15776 条）。
 - dsh-plugin-catalog：分页：第1页 6974 条（上游声明共 6974 条）。
 
@@ -95,6 +95,6 @@
 
 ## 复现命令
 
-    node scripts/build.mjs --origin https://example.workers.dev
+    node scripts/build.mjs --origin https://dsh-market-hub.netlify.app
     node scripts/validate.mjs
     node server/preview.mjs

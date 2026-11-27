@@ -3,15 +3,15 @@
   "providerId": "io.github.shenle-geleixiu.dsh-market-hub",
   "name": "DSH Plugin Market Hub",
   "description": "聚合 DSH 1024Store、dshfind、npm 与精选清单的标准目录来源。条目来源由各上游数据源提供，收录不代表安全审核。",
-  "homepage": "https://example.workers.dev/",
+  "homepage": "https://dsh-market-hub.netlify.app/",
   "attribution": {
     "name": "dsh-market-hub",
-    "url": "https://example.workers.dev/",
+    "url": "https://dsh-market-hub.netlify.app/",
     "notice": "目录元数据由 1024Store / dshfind / npm / 人工精选聚合而成，收录不代表安全审核或官方背书。"
   },
   "transport": {
     "kind": "https-json",
-    "endpoint": "https://example.workers.dev/v1/plugins",
+    "endpoint": "https://dsh-market-hub.netlify.app/v1/plugins",
     "method": "GET"
   },
   "query": {
