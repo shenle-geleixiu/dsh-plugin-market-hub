@@ -1,0 +1,17 @@
+/*
+  X-Content-Type-Options: nosniff
+
+/v1/plugins
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=60
+
+/catalog-source.json
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=60
+
+/catalog-source.static.json
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=60
+
+/catalog.json
+  Content-Type: application/json; charset=utf-8

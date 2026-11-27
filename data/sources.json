@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-27",
+  "targetItems": 480,
+  "minItems": 200,
+  "maxItems": 600,
+  "fetch": {
+    "delayMs": 300,
+    "timeoutMs": 20000,
+    "retries": 2,
+    "userAgent": "dsh-market-hub/0.1 (+https://github.com/dsh-market-hub; DSH catalog aggregator)"
+  },
+  "sources": [
+    {
+      "id": "curated",
+      "kind": "curated",
+      "enabled": true,
+      "name": "人工精选清单",
+      "files": [
+        "data/curated.json",
+        "research/curated-plugins.json"
+      ],
+      "note": "始终固定保留、不参与配额。data/curated.json 是本仓库维护的初始精选；research/curated-plugins.json 由研究同事维护，存在时自动合并（缺失则跳过）。"
+    },
+    {
+      "id": "1024store",
+      "kind": "1024store",
+      "enabled": true,
+      "name": "DSH 1024Store",
+      "homepage": "https://deepseek1024.com",
+      "url": "https://deepseek1024.com/api/v2/plugins",
+      "pageSize": 200,
+      "maxPages": 4,
+      "sort": "installs",
+      "quota": 170,
+      "note": "按 installs 排序取前 4 页（约 800 条候选）。只从 install 命令里提取 npm 包或 GitHub 路径身份，命令文本一律丢弃。"
+    },
+    {
+      "id": "dshfind",
+      "kind": "dshfind",
+      "enabled": true,
+      "name": "dshfind",
+      "homepage": "https://dshfind.com",
+      "url": "https://api.dshfind.com/market/v1/plugins",
+      "pageSize": 100,
+      "maxPagesPerQuery": 1,
+      "queries": [
+        {
+          "q": "mcp",
+          "label": "MCP"
+        },
+        {
+          "q": "memory",
+          "label": "记忆"
+        },
+        {
+          "q": "skill",
+          "label": "技能"
+        },
+        {
+          "q": "theme",
+          "label": "主题"
+        },
+        {
+          "q": "workflow",
+          "label": "工作流"
+        },
+        {
+          "q": "plugin",
+          "label": "插件"
+        }
+      ],
+      "quota": 60,
+      "note": "标准 page 格式，但总量约 2.9 万条；不做全量抓取，按关键词定向取样并用 cursor 分页，避免体积与可用性问题。"
+    },
+    {
+      "id": "npm-search",
+      "kind": "npm-search",
+      "enabled": true,
+      "name": "npm registry 搜索",
+      "homepage": "https://www.npmjs.com",
+      "url": "https://registry.npmjs.org/-/v1/search",
+      "quota": 90,
+      "queries": [
+        {
+          "text": "keywords:dsh-plugin",
+          "size": 250,
+          "label": "keywords:dsh-plugin",
+          "requireDshMention": true
+        },
+        {
+          "text": "keywords:deepseek-harness",
+          "size": 250,
+          "label": "keywords:deepseek-harness",
+          "requireDshMention": true
+        },
+        {
+          "text": "keywords:dsh",
+          "size": 250,
+          "label": "keywords:dsh",
+          "requireDshMention": true
+        },
+        {
+          "text": "@deepseek-ai/dsh",
+          "size": 250,
+          "label": "官方 @deepseek-ai 系列",
+          "official": true,
+          "maxItems": 36,
+          "preferNamePattern": "(mcp|skill|market|theme|widget|persona|goal|schedule|hooks|office|cua|otel|terminal|web-search|message|quote|card|todo|present|recommend|title|notif|translat|inspect|shortcut|command|badge|agent-team|detail|dependencies|working-directory|auto-review|vision)"
+        }
+      ],
+      "note": "社区关键词查询用于发现可 npm 安装的插件；官方查询只保留最多 36 条特征最像\"功能插件\"的包（核心 seam 库不进入目录，避免淹没社区插件）。"
+    },
+    {
+      "id": "dsh-so",
+      "kind": "format1-index",
+      "enabled": true,
+      "name": "dsh.so 市场索引",
+      "homepage": "https://dsh.so",
+      "url": "https://cdn.dsh.so/market/index.json",
+      "requireLabels": [
+        "install-verified"
+      ],
+      "excludeLabels": [
+        "risk-high",
+        "risk-critical"
+      ],
+      "sortBy": "stars",
+      "maxItems": 400,
+      "quota": 45,
+      "note": "format-1 索引（约 15,776 条，带 install-verified / risk / stars 标签）。只保留 install-verified、排除高风险，按 stars 取前 400 条候选；npm 身份优先，否则用 repository。"
+    },
+    {
+      "id": "dsh-plugin-catalog",
+      "kind": "format1-index",
+      "enabled": true,
+      "name": "dsh-plugin-catalog 索引",
+      "homepage": "https://awesome-dsh-plugin.com",
+      "url": "https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json",
+      "packageFromNpmVersion": true,
+      "sortBy": "updated",
+      "maxItems": 400,
+      "quota": 35,
+      "note": "format-1 索引（约 6,974 条，全部 npm 身份）。按 publishTimestamp 取最新 400 条候选，用 npm 包名去重。"
+    }
+  ],
+  "enrichment": {
+    "enrichCuratedVersions": true,
+    "note": "对精选条目访问 npm registry 的 /<pkg>/latest 刷新 latestVersion/license，失败时保留精选清单里的静态值。"
+  }
+}

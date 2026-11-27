@@ -1,0 +1,646 @@
+[
+  {
+    "npmPackage": "@deepseek-ai/dsh-mcp-manager",
+    "repositoryUrl": "https://github.com/deepseek-ai/deepseek-harness",
+    "displayName": "官方 MCP 服务器管理器",
+    "summary": "DeepSeek Harness 官方 MCP 服务器管理插件：以设置驱动的 mcp-client 实例舰队，统一查看运行时状态、重启与探活，把 MCP 服务器接入变成可管理的配置。",
+    "categories": [
+      "tools",
+      "integration"
+    ],
+    "source": "官方 monorepo deepseek-ai/deepseek-harness（packages/mcp/mcp-manager）+ npm registry",
+    "note": "官方包，属于 deepseek-ai/deepseek-harness 的 packages/mcp/mcp-manager；npm 已验证（latest 0.2.2-rc.2）。"
+  },
+  {
+    "npmPackage": "dshmarket",
+    "repositoryUrl": "https://github.com/dsh-market/dsh-market",
+    "displayName": "dshmarket 内置插件市场",
+    "summary": "在 DSH 设置页里浏览、搜索并一键安装社区插件的可视化市场：分类筛选、已装识别、一键更新与停用；npm 周下载约 27.6 万，是当前最主流的市场插件。",
+    "categories": [
+      "market"
+    ],
+    "source": "npm registry + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v1.84.2，周下载约 276k）；安装：dsh plugin --profile web add dshmarket。"
+  },
+  {
+    "npmPackage": "dsh-plugin-catalog",
+    "repositoryUrl": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
+    "displayName": "Awesome DSH Plugin 目录（format-1 索引）",
+    "summary": "以 npm 包发布的标准 format-1 插件索引（约 7 千条可安装条目），可被 DSH Discover 的 Index sources 直接加载，是接入社区目录最省事的方式。",
+    "categories": [
+      "market"
+    ],
+    "source": "npm registry + dsh.so format-1 index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v2026.1126.27880，周下载约 88k）；安装：dsh plugin --profile web add dsh-plugin-catalog。"
+  },
+  {
+    "npmPackage": "dsh-plugin",
+    "repositoryUrl": "https://github.com/dshplugin/dsh-plugin-hub",
+    "displayName": "dsh-plugin-hub 社区市场",
+    "summary": "面向 DSH 的社区插件市场，按官方插件清单格式浏览与安装，并提供插件更新说明；npm 周下载约 9.4 千。",
+    "categories": [
+      "market"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + npm search",
+    "note": "npm 已验证存在（HTTP 200，v2.4.4，周下载约 9399）；安装：dsh plugin --profile web add dsh-plugin。"
+  },
+  {
+    "npmPackage": "dsh-m",
+    "repositoryUrl": "https://github.com/iasiv5/dsh-m",
+    "displayName": "dsh-m 自定义清单市场",
+    "summary": "自定义清单的 DSH 插件市场：社区与精选双目录，支持收录、安装、卸载、升级，另带 agent 工具与 dshm CLI，Web 与桌面端均可用。",
+    "categories": [
+      "market"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.12.26，周下载约 8337）；安装：dsh plugin --profile web add dsh-m。"
+  },
+  {
+    "npmPackage": "dsh-skill-mcp-market",
+    "repositoryUrl": "https://github.com/kuailexiaozixin/dsh-skill-mcp-market",
+    "displayName": "技能与 MCP 市场",
+    "summary": "DSH 技能市场与 MCP 连接器市场：浏览实时技能源，一键安装 SKILL.md 技能与 MCP 连接器，装完即用、无需重启。",
+    "categories": [
+      "market",
+      "skill"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.5.181，周下载约 16k）；安装：dsh plugin --profile web add dsh-skill-mcp-market。"
+  },
+  {
+    "npmPackage": "dsh1024",
+    "repositoryUrl": "https://github.com/imsai-sh/awesome-deepseek-harness-plugins",
+    "displayName": "1024 Store 官方商店插件",
+    "summary": "把 deepseek1024.com 的实时插件目录装进 DSH：设置页内搜索、按分类筛选、查看安装量与 GitHub 活跃度并直接安装。",
+    "categories": [
+      "market"
+    ],
+    "source": "npm registry",
+    "note": "npm 已验证存在（HTTP 200，v0.5.0）；安装：dsh plugin --profile web add dsh1024。"
+  },
+  {
+    "npmPackage": null,
+    "repositoryUrl": "https://github.com/dsh-market/dsh-market",
+    "displayName": "dsh-market 插件市场",
+    "summary": "装在 DSH 里的插件市场：设置页内浏览、搜索全部社区插件，按分类筛选，确认后一键安装，已装插件一目了然。",
+    "categories": [
+      "market"
+    ],
+    "source": "GitHub repository (verified HTTP 200)",
+    "note": "GitHub 源码安装：dsh plugin --profile web add github:dsh-market/dsh-market；仓库 HTTP 200 已验证，1024Store 安装量榜前列。"
+  },
+  {
+    "npmPackage": "dsh-windows-mcp",
+    "repositoryUrl": "https://github.com/hellohub1212/dsh-windows-mcp",
+    "displayName": "Windows 桌面自动化 MCP",
+    "summary": "把 CursorTouch/Windows-MCP 接进 DSH，让 agent 直接操作 Windows 桌面窗口与控件。",
+    "categories": [
+      "tools"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.2.13，周下载约 121k）；安装：dsh plugin --profile web add dsh-windows-mcp。"
+  },
+  {
+    "npmPackage": "dsh-ops",
+    "repositoryUrl": "https://github.com/t-auto/dsh-ops",
+    "displayName": "跨平台文件与 PTC 工具",
+    "summary": "为 DSH 提供 Windows x64、Linux x64 与 macOS 原生文件工具和 PTC 工具，补足跨平台文件操作与沙箱能力。",
+    "categories": [
+      "tools"
+    ],
+    "source": "npm registry + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.5.5，周下载约 34k）；安装：dsh plugin --profile web add dsh-ops。"
+  },
+  {
+    "npmPackage": "dsh-free-search",
+    "repositoryUrl": "https://github.com/dddmuc/dsh-free-search",
+    "displayName": "免费多引擎联网搜索",
+    "summary": "给 DSH 接入 42 个搜索/抓取引擎（Bing、DuckDuckGo、AnySearch、SearXNG 等），无需 API Key 即可联网检索。",
+    "categories": [
+      "tools",
+      "web"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.9.88，周下载约 45k）；安装：dsh plugin --profile web add dsh-free-search。"
+  },
+  {
+    "npmPackage": "@liustack/modsearch",
+    "repositoryUrl": "https://github.com/liustack/modsearch",
+    "displayName": "modsearch 搜索桥",
+    "summary": "为纯文本 agent 提供联网搜索与 X（Twitter）搜索桥，返回带引用的结构化 JSON 证据，支持 search 与 fetch。",
+    "categories": [
+      "tools",
+      "web"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v5.10.17，周下载约 19k）；安装：dsh plugin --profile web add @liustack/modsearch。"
+  },
+  {
+    "npmPackage": "dsh-pdf-mineru",
+    "repositoryUrl": "https://github.com/yurzi/dsh-pdf-mineru",
+    "displayName": "PDF 解析（MinerU）",
+    "summary": "用 MinerU（官方云服务或自建）在 DSH 里读 PDF：版面还原、图文混排解析，并把结果交给模型。",
+    "categories": [
+      "tools",
+      "office"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.2.4，周下载约 12k）；安装：dsh plugin --profile web add dsh-pdf-mineru。"
+  },
+  {
+    "npmPackage": "@anionex/dsh-vision-toolkit",
+    "repositoryUrl": "https://github.com/anionex/dsh-vision-toolkit",
+    "displayName": "视觉工具包",
+    "summary": "一键给纯文本模型加视觉能力：粘贴图片即可看图问答、多图比较、长图 OCR 与截图理解。",
+    "categories": [
+      "tools"
+    ],
+    "source": "npm registry + dsh.so top-rank + awesome-dsh-plugin index",
+    "note": "npm 已验证存在（HTTP 200，v0.1.53）；安装：dsh plugin --profile web add @anionex/dsh-vision-toolkit。"
+  },
+  {
+    "npmPackage": "dsh-computer-use-win",
+    "repositoryUrl": "https://github.com/yu-tao-li/dsh-computer-use-win",
+    "displayName": "Windows Computer Use",
+    "summary": "Windows 计算机使用能力：MCP stdio 服务加 PowerShell UIA 工具，让 agent 能看屏并点击操作桌面应用。",
+    "categories": [
+      "tools"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.6.4，周下载约 11k）；安装：dsh plugin --profile web add dsh-computer-use-win。"
+  },
+  {
+    "npmPackage": "dsh-patch-edit-plus",
+    "repositoryUrl": "https://github.com/drscrewdriver/dsh-patch-edit-plus",
+    "displayName": "apply_patch 风格编辑",
+    "summary": "为 DSH 增加 patch 式文件编辑：一个 apply_patch 工具接受 git 风格补丁，批量改动更稳、更省 token。",
+    "categories": [
+      "tools",
+      "dev"
+    ],
+    "source": "npm registry + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.4.13，周下载约 15k）；安装：dsh plugin --profile web add dsh-patch-edit-plus。"
+  },
+  {
+    "npmPackage": "@wxg-prc-cpg/browser-skill-dsh-plugin",
+    "repositoryUrl": "https://github.com/tencent/browserskill",
+    "displayName": "BrowserSkill 浏览器自动化",
+    "summary": "把腾讯 BrowserSkill 浏览器自动化（bsk_* 工具）接入 DSH，可操控真实登录状态的浏览器完成任务。",
+    "categories": [
+      "tools",
+      "web"
+    ],
+    "source": "npm registry + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.5.0，周下载约 12k）；安装：dsh plugin --profile web add @wxg-prc-cpg/browser-skill-dsh-plugin。"
+  },
+  {
+    "npmPackage": "dsh-tidy-display",
+    "repositoryUrl": "https://github.com/drscrewdriver/dsh-tidy-display",
+    "displayName": "阅读视图与消息轨道",
+    "summary": "更安静的 DSH 界面：阅读视图、消息轨道与智能高亮，长对话阅读更省力。",
+    "categories": [
+      "ui"
+    ],
+    "source": "npm registry + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.6.6，周下载约 19k）；安装：dsh plugin --profile web add dsh-tidy-display。"
+  },
+  {
+    "npmPackage": "dsh-claude-style",
+    "repositoryUrl": "https://github.com/nwflower/dsh-claude-style",
+    "displayName": "Claude Code 风格主题",
+    "summary": "把 DSH Web GUI 换成 Claude Code Desktop 风格的主题与交互细节。",
+    "categories": [
+      "ui",
+      "theme"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.22.4，周下载约 13k）；安装：dsh plugin --profile web add dsh-claude-style。"
+  },
+  {
+    "npmPackage": "dsh-whale-widget",
+    "repositoryUrl": "https://github.com/meteornox/deepseek-balance-whale-widget",
+    "displayName": "余额小鲸鱼挂件",
+    "summary": "Web 界面右下角的 DeepSeek 余额/用量挂件：余额、今日已用、峰谷计价与自定义点击气泡序列。",
+    "categories": [
+      "ui",
+      "fun"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.4.2，周下载约 35k）；安装：dsh plugin --profile web add dsh-whale-widget。"
+  },
+  {
+    "npmPackage": "dsh-plugin-wallpaper-engine",
+    "repositoryUrl": "https://github.com/elysia395/dsh-wallpaper-engine",
+    "displayName": "Wallpaper Engine 壁纸背景",
+    "summary": "把本机 Wallpaper Engine 壁纸渲染进 DSH Web GUI 背景，支持多个滑动条调整壁纸效果。",
+    "categories": [
+      "ui",
+      "theme"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v1.4.3，周下载约 24k）；安装：dsh plugin --profile web add dsh-plugin-wallpaper-engine。"
+  },
+  {
+    "npmPackage": "dsh-genui",
+    "repositoryUrl": "https://github.com/lhuans/dsh-genui",
+    "displayName": "GenUI 交互视图",
+    "summary": "在 DSH 里生成交互式图表、表单、计算器与仪表盘等 GenUI 视图，结果可直接操作。",
+    "categories": [
+      "ui"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.3.4，周下载约 11k）；安装：dsh plugin --profile web add dsh-genui。"
+  },
+  {
+    "npmPackage": "deep-view",
+    "repositoryUrl": "https://github.com/fei2411/deep-view",
+    "displayName": "Deep View 交互视图",
+    "summary": "在任意 DSH 会话中渲染图表、表格、输入项与问答等交互视图，让回答可点可改。",
+    "categories": [
+      "ui"
+    ],
+    "source": "npm registry + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.1.2，周下载约 32k）；安装：dsh plugin --profile web add deep-view。"
+  },
+  {
+    "npmPackage": "dsh-live-token-stats",
+    "repositoryUrl": "https://github.com/better-er/dsh-live-token-stats",
+    "displayName": "实时 Token 统计",
+    "summary": "基于 DeepSeek 官方 BPE 分词表，在输入框下方实时显示 token 状态与流式用量，并做上下文超限预警。",
+    "categories": [
+      "ui",
+      "tools"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.4.9，周下载约 8351）；安装：dsh plugin --profile web add dsh-live-token-stats。"
+  },
+  {
+    "npmPackage": "@deepseek-harness-tui/dsh-tui",
+    "repositoryUrl": "https://github.com/ccch1mneyyy/dsh-tui",
+    "displayName": "DSH TUI 终端界面",
+    "summary": "Claude Code 风格的全屏终端 UI：像素鲸鱼顶栏、实时状态行与思考流式展开。",
+    "categories": [
+      "ui",
+      "dev"
+    ],
+    "source": "npm registry + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.20.2，周下载约 16k）；安装：dsh plugin --profile web add @deepseek-harness-tui/dsh-tui。"
+  },
+  {
+    "npmPackage": "dsh-unlag",
+    "repositoryUrl": "https://github.com/regrevia/dsh-unlag",
+    "displayName": "桌面端刷新与热重载",
+    "summary": "给 DSH 桌面端加自己的刷新按钮：改插件不用重启，卡顿时可一键刷新且不影响进行中的会话。",
+    "categories": [
+      "dev",
+      "ui"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v1.17.11，周下载约 7805）；安装：dsh plugin --profile web add dsh-unlag。"
+  },
+  {
+    "npmPackage": "dsh-mnemon",
+    "repositoryUrl": "https://github.com/omdsh-dev/dsh-mnemon",
+    "displayName": "可组合上下文服务",
+    "summary": "可组合、视图化的上下文服务：可插拔来源与策略，为不同任务组装合适的上下文内容。",
+    "categories": [
+      "memory"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.5.56，周下载约 42k）；安装：dsh plugin --profile web add dsh-mnemon。"
+  },
+  {
+    "npmPackage": "@openviking/dsh-memory-plugin",
+    "repositoryUrl": "https://github.com/volcengine/openviking",
+    "displayName": "长期记忆与知识检索",
+    "summary": "整合长期记忆、知识检索与技能，为智能体提供可自演进的上下文数据库。",
+    "categories": [
+      "memory"
+    ],
+    "source": "npm registry + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.5.44，周下载约 9304）；安装：dsh plugin --profile web add @openviking/dsh-memory-plugin。"
+  },
+  {
+    "npmPackage": "dsh-fish-memory",
+    "repositoryUrl": "https://github.com/yuuyuko-uu/dsh-fish-memory",
+    "displayName": "会淡忘的长期记忆",
+    "summary": "给会话一份会随时间淡忘的长期记忆，每条记忆都带时间衰减，更接近真实记忆。",
+    "categories": [
+      "memory"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v1.6.7，周下载约 7894）；安装：dsh plugin --profile web add dsh-fish-memory。"
+  },
+  {
+    "npmPackage": "dsh-connect-workbuddy",
+    "repositoryUrl": "https://github.com/dingminhua/dsh-connect-workbuddy",
+    "displayName": "WorkBuddy 模型接入",
+    "summary": "把本机登录的 WorkBuddy 模型（国内版与国际版）接入 DSH：自动读取积分倍率，支持逐模型图片输入。",
+    "categories": [
+      "model"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v5.32.2，周下载约 37k）；安装：dsh plugin --profile web add dsh-connect-workbuddy。"
+  },
+  {
+    "npmPackage": "dsh-agy-link",
+    "repositoryUrl": "https://github.com/amlyczz/dsh-agy-link",
+    "displayName": "Antigravity 模型接入",
+    "summary": "通过本机 agy CLI 把 Google Antigravity 的 Gemini/Claude 模型流式接入 DSH。",
+    "categories": [
+      "model"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.6.102，周下载约 16k）；安装：dsh plugin --profile web add dsh-agy-link。"
+  },
+  {
+    "npmPackage": "dsh-codex-subscription",
+    "repositoryUrl": "https://github.com/wsl043/dsh-codex-subscription",
+    "displayName": "Codex 订阅接入",
+    "summary": "用 OAuth 把 ChatGPT/Codex 订阅接入 DSH，带配额管理与安全边界。",
+    "categories": [
+      "model"
+    ],
+    "source": "npm registry + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v3.2.33，周下载约 11k）；安装：dsh plugin --profile web add dsh-codex-subscription。"
+  },
+  {
+    "npmPackage": "@nanmicoder/dsh-agent-teams",
+    "repositoryUrl": "https://github.com/nanmicoder/dsh-agent-teams",
+    "displayName": "AgentTeams 多智能体",
+    "summary": "多智能体团队协作：队长与成员分工，共享任务与消息，把复杂任务拆给一组 agent。",
+    "categories": [
+      "workflow"
+    ],
+    "source": "npm registry + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.1.31，周下载约 13k）；安装：dsh plugin --profile web add @nanmicoder/dsh-agent-teams。"
+  },
+  {
+    "npmPackage": "@marsken/dsh-studio",
+    "repositoryUrl": "https://github.com/marsken88/dsh-studio",
+    "displayName": "DSH Studio 角色工作区",
+    "summary": "基于角色的多智能体工作区（产品、架构、开发等），按角色组织协作流程。",
+    "categories": [
+      "workflow"
+    ],
+    "source": "npm registry + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.18.4，周下载约 27k）；安装：dsh plugin --profile web add @marsken/dsh-studio。"
+  },
+  {
+    "npmPackage": "ds-bot",
+    "repositoryUrl": "https://github.com/fei2411/ds-bot",
+    "displayName": "DS Bot 长期 Bot 团队",
+    "summary": "为 DSH 提供一组长期存在的 Bot：主 Bot 与 Bot 间通信，像团队一样长期协作。",
+    "categories": [
+      "workflow"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.3.10，周下载约 16k）；安装：dsh plugin --profile web add ds-bot。"
+  },
+  {
+    "npmPackage": "dsh-agent-compare",
+    "repositoryUrl": "https://github.com/lijiaqi-ai-product-manager/dsh-agent-compare",
+    "displayName": "多方案对比",
+    "summary": "让同一想法并行跑 2–4 个实现方案，比较回答、文件与网页，可盲选或公开对比后采纳。",
+    "categories": [
+      "workflow"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v3.3.1，周下载约 143k）；安装：dsh plugin --profile web add dsh-agent-compare。"
+  },
+  {
+    "npmPackage": "dsh-mobile-plugin",
+    "repositoryUrl": "https://github.com/wnluo/dsh-mobile-plugin",
+    "displayName": "DSH 移动端接入",
+    "summary": "提供移动 API（/api/mobile/v1）与中继客户端，让手机 App/浏览器安全访问桌面端 DSH。",
+    "categories": [
+      "integration"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.5.126，周下载约 231k）；安装：dsh plugin --profile web add dsh-mobile-plugin。"
+  },
+  {
+    "npmPackage": "dsh-remote",
+    "repositoryUrl": "https://github.com/flymysql/dsh-remote",
+    "displayName": "SSH 远程工作区",
+    "summary": "为 DSH 增加 SSH 远程工作区：跨主机并行项目，远程文件与命令都在同一会话里。",
+    "categories": [
+      "integration"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v1.5.0，周下载约 131k）；安装：dsh plugin --profile web add dsh-remote。"
+  },
+  {
+    "npmPackage": "ds-harness-remote",
+    "repositoryUrl": "https://github.com/liguobao/ds-harness-remote",
+    "displayName": "P2P 加密远程访问",
+    "summary": "基于 P2P 的端到端加密远程访问，让 DSH、CodeX、Claude 等运行环境在异地安全可达。",
+    "categories": [
+      "integration"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.6.8，周下载约 37k）；安装：dsh plugin --profile web add ds-harness-remote。"
+  },
+  {
+    "npmPackage": "@xmanrui/dsh-im",
+    "repositoryUrl": "https://github.com/xmanrui/dsh-im",
+    "displayName": "IM 机器人接入",
+    "summary": "把微信、飞书、企微、钉钉、QQ、Telegram、WhatsApp、Slack、Discord、Matrix 接入 DSH。",
+    "categories": [
+      "integration"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v5.10.0，周下载约 20k）；安装：dsh plugin --profile web add @xmanrui/dsh-im。"
+  },
+  {
+    "npmPackage": "@tencent-connect/dsh-qqbot",
+    "repositoryUrl": "https://github.com/tencent-connect/dsh-qqbot",
+    "displayName": "QQ 机器人接入",
+    "summary": "在 QQ 私聊和群聊里直接对话 DeepSeek Harness，把 DSH 接到 QQ 生态。",
+    "categories": [
+      "integration"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.5.5，周下载约 7640）；安装：dsh plugin --profile web add @tencent-connect/dsh-qqbot。"
+  },
+  {
+    "npmPackage": "dsh-notify-me",
+    "repositoryUrl": "https://github.com/chromoany/dsh-notify-me",
+    "displayName": "系统通知与提醒",
+    "summary": "离开 DSH 页面也能收到提醒：需要操作或后台完成时发系统通知、标题标记与提示音，并支持审批快捷裁决。",
+    "categories": [
+      "integration"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v1.28.2，周下载约 8976）；安装：dsh plugin --profile web add dsh-notify-me。"
+  },
+  {
+    "npmPackage": "@michengai/dsh-skills-manager",
+    "repositoryUrl": "https://github.com/michengai/dsh-skills-manager",
+    "displayName": "技能管理器",
+    "summary": "在 DSH 中统一加载并安全管理本机 Agent Skills，组织技能集合。",
+    "categories": [
+      "skill"
+    ],
+    "source": "npm registry + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v1.5.5，周下载约 26k）；安装：dsh plugin --profile web add @michengai/dsh-skills-manager。"
+  },
+  {
+    "npmPackage": "@tt-a1i/archify-dsh",
+    "repositoryUrl": "https://github.com/tt-a1i/archify",
+    "displayName": "Archify 架构图技能",
+    "summary": "把架构、流程、时序、数据流图的生成能力打包成技能，输出带动效的自包含 HTML 并支持导出。",
+    "categories": [
+      "skill"
+    ],
+    "source": "npm registry + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v1.2.0，周下载约 13k）；安装：dsh plugin --profile web add @tt-a1i/archify-dsh。"
+  },
+  {
+    "npmPackage": "dsh-univer-office",
+    "repositoryUrl": "https://github.com/dream-num/dsh-univer-office",
+    "displayName": "Univer 在线表格文档",
+    "summary": "DSH 与 Univer 集成：内置协作网关与查看器，可在会话里内嵌编辑表格与文档。",
+    "categories": [
+      "office"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.6.2，周下载约 20k）；安装：dsh plugin --profile web add dsh-univer-office。"
+  },
+  {
+    "npmPackage": "dsh-ppt",
+    "repositoryUrl": "https://github.com/stardustlc666/dsh-ppt",
+    "displayName": "演示文稿引擎",
+    "summary": "DSH 演示文稿引擎与 16:9 胶片灯箱工作台，可 1:1 套用公司模板并保留可编辑母版。",
+    "categories": [
+      "office"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v1.1.0，周下载约 19k）；安装：dsh plugin --profile web add dsh-ppt。"
+  },
+  {
+    "npmPackage": "dsh-remotion",
+    "repositoryUrl": "https://github.com/stardustlc666/dsh-remotion",
+    "displayName": "React 视频创作台",
+    "summary": "DSH 的 React 视频创作工作台：多轨导演台、实时监看与 LED 矩阵，导出视频成片。",
+    "categories": [
+      "office",
+      "creator"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.13.4，周下载约 9165）；安装：dsh plugin --profile web add dsh-remotion。"
+  },
+  {
+    "npmPackage": "dsh-image-gen",
+    "repositoryUrl": "https://github.com/shanliuling/dsh-image-gen",
+    "displayName": "图像生成",
+    "summary": "把类 ChatGPT 的图片生成接入 DSH：支持 Gemini、OpenAI、Seedream 等图像模型。",
+    "categories": [
+      "office",
+      "creator"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.12.3，周下载约 23k）；安装：dsh plugin --profile web add dsh-image-gen。"
+  },
+  {
+    "npmPackage": "dsh-pet",
+    "repositoryUrl": "https://github.com/pc2005-cloud/dsh-pet",
+    "displayName": "桌面宠物大肥鱼",
+    "summary": "住在 DSH 里的蓝色大肥鱼宠物：会溜达、玩魔方、打盹，可拖拽互动。",
+    "categories": [
+      "fun"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.4.9，周下载约 53k）；安装：dsh plugin --profile web add dsh-pet。"
+  },
+  {
+    "npmPackage": "dsh-meme",
+    "repositoryUrl": "https://github.com/yyh-001/dsh-meme",
+    "displayName": "表情包插件",
+    "summary": "输入框一键发图：图库与情绪筛选、悬浮大图预览、多图库开关与 AI 学图。",
+    "categories": [
+      "fun"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.1.86，周下载约 10k）；安装：dsh plugin --profile web add dsh-meme。"
+  },
+  {
+    "npmPackage": "dsh-boot-suite",
+    "repositoryUrl": "https://github.com/leerolling/dsh-boot-suite",
+    "displayName": "启动动画套件",
+    "summary": "两幕启动动画（暖白档案与鲸鱼娘睁眼），支持导入视频/图片、三段转场与配音音色。",
+    "categories": [
+      "fun",
+      "ui"
+    ],
+    "source": "npm registry + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v2.16.16，周下载约 8315）；安装：dsh plugin --profile web add dsh-boot-suite。"
+  },
+  {
+    "npmPackage": "dsh-trust-check",
+    "repositoryUrl": "https://github.com/liuwenji007/dsh-trust-check",
+    "displayName": "插件能力披露",
+    "summary": "对 DSH 插件做静态能力披露：能力清单、注入点与风险，一眼看清插件会动什么。",
+    "categories": [
+      "security"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.2.6，周下载约 9497）；安装：dsh plugin --profile web add dsh-trust-check。"
+  },
+  {
+    "npmPackage": "dsh-perm-gate",
+    "repositoryUrl": "https://github.com/drscrewdriver/dsh-perm-gate",
+    "displayName": "权限门禁",
+    "summary": "适配 DSH 0.1.5 线的权限门禁插件，用单一自足实现收紧工具审批。",
+    "categories": [
+      "security"
+    ],
+    "source": "npm registry + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v5.7.5，周下载约 36k）；安装：dsh plugin --profile web add dsh-perm-gate。"
+  },
+  {
+    "npmPackage": "dsh-plugin-health",
+    "repositoryUrl": "https://github.com/easonmws/dsh-plugin-health",
+    "displayName": "插件健康诊断",
+    "summary": "诊断 DSH 插件安装、兼容性与实际加载问题，给出可操作的修复结论。",
+    "categories": [
+      "security",
+      "dev"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v3.3.0，周下载约 8900）；安装：dsh plugin --profile web add dsh-plugin-health。"
+  },
+  {
+    "npmPackage": "@michengai/dsh-archive-manager",
+    "repositoryUrl": "https://github.com/michengai/dsh-archive-manager",
+    "displayName": "会话归档管理",
+    "summary": "归档、恢复、收藏和永久删除会话，并诊断损坏的会话日志。",
+    "categories": [
+      "session"
+    ],
+    "source": "npm registry + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v1.5.0，周下载约 26k）；安装：dsh plugin --profile web add @michengai/dsh-archive-manager。"
+  },
+  {
+    "npmPackage": "dsh-manage-session",
+    "repositoryUrl": "https://github.com/drscrewdriver/dsh-manage-session",
+    "displayName": "会话控制台",
+    "summary": "统一管理活跃与已归档会话：归档视图、按工作区搜索、回收站恢复与按周期压缩。",
+    "categories": [
+      "session"
+    ],
+    "source": "npm registry + dsh.so format-1 index + dsh.so top-rank + awesome-dsh-plugin index + npm search",
+    "note": "npm 已验证存在（HTTP 200，v2.0.30，周下载约 13k）；安装：dsh plugin --profile web add dsh-manage-session。"
+  },
+  {
+    "npmPackage": "@leiyi-works/dsh-cloud-sync",
+    "repositoryUrl": null,
+    "displayName": "云端同步",
+    "summary": "把 DSH 配置与工作区同步到云端，并修复默认工作区被重建等边界问题。",
+    "categories": [
+      "dev"
+    ],
+    "source": "npm registry + npm search",
+    "note": "npm 已验证存在（HTTP 200，v0.12.6，周下载约 29k）；安装：dsh plugin --profile web add @leiyi-works/dsh-cloud-sync。"
+  }
+]

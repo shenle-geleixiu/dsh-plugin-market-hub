@@ -1,0 +1,25 @@
+# Cloudflare Worker 部署配置（在仓库根目录执行 npx wrangler deploy）
+#
+# 首次部署：
+#   npm run build
+#   npx wrangler login            # 或设置 CLOUDFLARE_API_TOKEN
+#   npx wrangler deploy
+#
+# 部署成功后 Worker 会提供：
+#   https://<worker>.<subdomain>.workers.dev/catalog-source.json
+#   https://<worker>.<subdomain>.workers.dev/v1/plugins
+# manifest 里的 endpoint 使用请求 origin 动态生成，因此 workers.dev 域名天然满足同源约束。
+#
+# GitHub Actions 部署见 .github/workflows/deploy-worker.yml（需要 secrets：
+# CLOUDFLARE_API_TOKEN 与 CLOUDFLARE_ACCOUNT_ID）。
+
+name = "dsh-market-hub"
+main = "worker/index.mjs"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# 可选：绑定自定义域名时取消注释，并在 env 里显式设置 CATALOG_ORIGIN，
+# 让 manifest 始终指向你对外公布的同源地址。
+# routes = [{ pattern = "catalog.example.com", custom_domain = true }]
+# [vars]
+# CATALOG_ORIGIN = "https://catalog.example.com"

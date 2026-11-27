@@ -1,0 +1,22 @@
+{
+  "name": "dsh-market-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH Community Market 标准目录来源聚合器：把 1024Store / dshfind / npm / 精选清单归一化为可被 DSH 社区插件市场登记的标准 HTTPS 来源",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "serve": "node server/preview.mjs",
+    "test": "node --test test/smoke.test.mjs",
+    "build:worker": "node scripts/build-worker.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}

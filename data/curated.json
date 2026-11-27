@@ -1,0 +1,975 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-27",
+  "note": "本文件是本仓库维护的初始精选清单。条目字段：name/displayName/summary/categories/priority 必填，package 或 repository 至少其一；构建时会对 package 访问 npm registry 刷新 latestVersion。research/curated-plugins.json 存在时会被自动合并。",
+  "count": 35,
+  "items": [
+    {
+      "name": "@deepseek-ai/dsh-mcp-manager",
+      "displayName": "MCP 服务器管理器",
+      "summary": "设置驱动的 MCP 客户端集群管理：查看运行时状态、重启与探活，是官方 MCP 接入的核心插件。",
+      "categories": [
+        "mcp",
+        "devtools"
+      ],
+      "priority": 95,
+      "featured": true,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-mcp-manager"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/mcp/mcp-manager"
+      },
+      "description": "MCP server manager: a settings-driven fleet of mcp-client instances with runtime status, restart, and probe",
+      "latestVersion": "0.2.2-rc.2",
+      "license": "MIT",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-plugin-manager",
+      "displayName": "插件与 Bundle 管理器",
+      "summary": "当前 profile 的插件与 bundle 管理，由 dsh CLI、Web 与 agent 工具共用。",
+      "categories": [
+        "devtools"
+      ],
+      "priority": 92,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-plugin-manager"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/boot/plugin-manager"
+      },
+      "description": "Current-profile plugin and bundle management shared by dsh CLI, Web and agent tools",
+      "latestVersion": "0.1.6-alpha.2",
+      "license": "MIT",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-client-ui-plugin-market",
+      "displayName": "插件市场发现页",
+      "summary": "dsh Web 插件页的「发现」标签页：浏览已配置的插件市场索引并安装对应 bundle。",
+      "categories": [
+        "ui"
+      ],
+      "priority": 82,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-client-ui-plugin-market"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/client/ui-plugin-market"
+      },
+      "description": "Discover tab of the dsh web Plugins page: browse configured plugin market indexes and install their bundles",
+      "latestVersion": "0.2.1-alpha.4",
+      "license": "MIT",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-tool-office",
+      "displayName": "Office 工具",
+      "summary": "面向模型的 Office 工具集：文档渲染、格式转换与重算。",
+      "categories": [
+        "productivity"
+      ],
+      "priority": 88,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-tool-office"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/document/tool-office"
+      },
+      "description": "Model-facing Office tools for rendering, converting, and recalculating documents",
+      "latestVersion": "0.2.2-rc.2",
+      "license": "MIT",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-schedule",
+      "displayName": "定时提醒服务",
+      "summary": "基于会话事件日志的 agent 级持久 after / at / 定频提醒。",
+      "categories": [
+        "productivity"
+      ],
+      "priority": 84,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-schedule"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/schedule/schedule"
+      },
+      "description": "Agent-scoped durable after, at, and fixed-rate reminders over the session event log",
+      "latestVersion": "0.0.1-rc.3",
+      "license": "BSD-3-Clause",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-agent-team",
+      "displayName": "Agent Teams 实验特性",
+      "summary": "隐式根 Agent Teams 名册、持久 peer 邮箱与共享任务 DAG（实验特性）。",
+      "categories": [
+        "productivity"
+      ],
+      "priority": 86,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-experimental-agent-team"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/experimental/agent-team"
+      },
+      "description": "Implicit-root Agent Teams roster, durable peer mailbox, and shared task DAG",
+      "latestVersion": "0.1.5-alpha.2",
+      "license": "MIT",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-hooks-codex",
+      "displayName": "Codex Hooks 桥接",
+      "summary": "桥接插件：在 DSH 拦截缝上直接运行 Codex hooks.json 钩子配置。",
+      "categories": [
+        "integration"
+      ],
+      "priority": 80,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-hooks-codex"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/hooks/hooks-codex"
+      },
+      "description": "Bridge plugin: run a Codex hooks.json hook config on the DeepSeek Harness interception seams",
+      "latestVersion": "0.0.1-rc.1",
+      "license": "BSD-3-Clause",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-hooks-claude-code",
+      "displayName": "Claude Code Hooks 桥接",
+      "summary": "桥接插件：运行 Claude Code hooks.json / settings 钩子配置。",
+      "categories": [
+        "integration"
+      ],
+      "priority": 80,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-hooks-claude-code"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/hooks/hooks-claude-code"
+      },
+      "description": "Bridge plugin: run a Claude Code hooks.json / settings hook config on the DeepSeek Harness interception seams",
+      "latestVersion": "0.0.1-rc.5",
+      "license": "BSD-3-Clause",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-cua",
+      "displayName": "Computer Use 工具",
+      "summary": "共享的 Computer Use 应用对象、授权与带日志的工具执行。",
+      "categories": [
+        "integration"
+      ],
+      "priority": 78,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-cua"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/experimental/cua"
+      },
+      "description": "Shared Computer Use application objects, authorization, and logged tool execution",
+      "latestVersion": "0.2.1-alpha.3",
+      "license": "MIT",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-web-search-deepseek",
+      "displayName": "DeepSeek 搜索提供方",
+      "summary": "基于 DeepSeek 的搜索提供方：通过 Anthropic 兼容 API 提供原生 web_search。",
+      "categories": [
+        "integration"
+      ],
+      "priority": 78,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-web-search-deepseek"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/web/web-search-deepseek"
+      },
+      "description": "DeepSeek-backed search provider (native web_search via the Anthropic-compatible API) for the DeepSeek Harness web capability seam (ctx.web)",
+      "latestVersion": "0.0.1-rc.1",
+      "license": "BSD-3-Clause",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-tool-terminal",
+      "displayName": "持久终端工具",
+      "summary": "六个面向模型的持久 PTY 工具，带 owner 隔离与后台任务集成。",
+      "categories": [
+        "devtools"
+      ],
+      "priority": 76,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-tool-terminal"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/terminal/tool-terminal"
+      },
+      "description": "Six model-facing persistent PTY tools with owner isolation and generic background-job integration",
+      "latestVersion": "0.0.1-rc.5",
+      "license": "BSD-3-Clause",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-message-quotes",
+      "displayName": "消息引用",
+      "summary": "选中文本引用与 Markdown 引用块展示。",
+      "categories": [
+        "ui"
+      ],
+      "priority": 74,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-message-quotes"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/session/message-quotes"
+      },
+      "description": "Selected-text quotation and Markdown blockquote presentation",
+      "latestVersion": "0.2.2-alpha.2",
+      "license": "MIT",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-action-cards",
+      "displayName": "操作卡片",
+      "summary": "答案下方的可选操作卡片：共享提案工具、卡片状态、用户操作与状态通知。",
+      "categories": [
+        "ui"
+      ],
+      "priority": 74,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-action-cards"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/experimental/action-cards"
+      },
+      "description": "Optional action cards below answers: one shared proposal tool, card state, user actions and status notices",
+      "latestVersion": "0.2.2-alpha.2",
+      "license": "MIT",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-plugin-detail",
+      "displayName": "插件详情文档",
+      "summary": "插件详情文档：meta.detail 或 README 选择、图片路径，以及本地与 npm CDN 文件来源。",
+      "categories": [
+        "devtools"
+      ],
+      "priority": 70,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-plugin-detail"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/util/plugin-detail"
+      },
+      "description": "Plugin detail documents: meta.detail or README selection, image paths, and local and npm CDN file sources",
+      "latestVersion": "0.2.2-alpha.2",
+      "license": "MIT",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-plugin-market-index",
+      "displayName": "插件市场索引格式",
+      "summary": "插件市场索引格式 1：JSON 校验、相对图标解析与固定安装参数。",
+      "categories": [
+        "devtools"
+      ],
+      "priority": 70,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-plugin-market-index"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/util/plugin-market-index"
+      },
+      "description": "Plugin market index format 1: JSON validation, relative icon resolution, and pinned install arguments",
+      "latestVersion": "0.2.1-alpha.4",
+      "license": "MIT",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-goal",
+      "displayName": "目标状态服务",
+      "summary": "事件溯源的会话内目标状态与生命周期服务。",
+      "categories": [
+        "productivity"
+      ],
+      "priority": 68,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-goal"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/goal/goal"
+      },
+      "description": "Event-sourced same-session goal state and lifecycle service for the DeepSeek Harness",
+      "latestVersion": "0.0.1-rc.1",
+      "license": "BSD-3-Clause",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-tool-goal",
+      "displayName": "目标工具",
+      "summary": "面向模型的会话内目标工具，带执行期权限检查。",
+      "categories": [
+        "productivity"
+      ],
+      "priority": 68,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-tool-goal"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/goal/tool-goal"
+      },
+      "description": "Model-facing same-session goal tools with execution-time authority checks",
+      "latestVersion": "0.0.1-rc.1",
+      "license": "BSD-3-Clause",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-otel",
+      "displayName": "OpenTelemetry 遥测",
+      "summary": "Cordis 服务：独立普通事件与字节受限会话日志的 OTLP 通道。",
+      "categories": [
+        "devtools"
+      ],
+      "priority": 66,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-otel"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/telemetry/otel"
+      },
+      "description": "Cordis service for independent ordinary-event and byte-bounded Session-log OTLP channels",
+      "latestVersion": "0.2.0-rc.1",
+      "license": "MIT",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-persona",
+      "displayName": "部署人设",
+      "summary": "由组合式配置书写的部署人设段落。",
+      "categories": [
+        "productivity"
+      ],
+      "priority": 60,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-persona"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/preset/persona"
+      },
+      "description": "Composition-authored deployment persona section for the DeepSeek Harness",
+      "latestVersion": "0.0.1-rc.1",
+      "license": "BSD-3-Clause",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "@deepseek-ai/dsh-subagent",
+      "displayName": "子代理缝",
+      "summary": "抽象子代理缝（ctx.subagents）：具名提供方注册表，用于委派子代理。",
+      "categories": [
+        "devtools"
+      ],
+      "priority": 58,
+      "package": {
+        "registry": "npm",
+        "name": "@deepseek-ai/dsh-subagent"
+      },
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/subagent/subagent"
+      },
+      "description": "Abstract subagent seam (ctx.subagents): named-provider registry for delegating to child agents",
+      "latestVersion": "0.0.1-rc.1",
+      "license": "BSD-3-Clause",
+      "publisher": {
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "name": "dshmarket",
+      "displayName": "DSH 可视化插件市场",
+      "summary": "DSH 里的可视化插件市场：浏览、搜索并一键安装社区插件。",
+      "categories": [
+        "devtools",
+        "ui"
+      ],
+      "priority": 90,
+      "featured": true,
+      "package": {
+        "registry": "npm",
+        "name": "dshmarket"
+      },
+      "repository": {
+        "url": "https://github.com/dsh-market/dsh-market"
+      },
+      "description": "Visual plugin market inside DeepSeek Harness — browse, search, and one-click install community plugins. · DSH 可视化插件市场：逛一逛，点一下，装好。",
+      "latestVersion": "1.84.2",
+      "license": "MIT",
+      "keywords": [
+        "deepseek",
+        "harness",
+        "dsh",
+        "dsh-plugin",
+        "marketplace",
+        "market",
+        "plugin-manager"
+      ],
+      "homepage": "https://dshmarket.com",
+      "publisher": {
+        "name": "fkysly"
+      }
+    },
+    {
+      "name": "dsh-windows-mcp",
+      "displayName": "Windows 桌面自动化",
+      "summary": "通过官方 MCP 客户端桥接 CursorTouch/Windows-MCP，提供截图、UI 自动化、输入、剪贴板、进程与注册表能力。",
+      "categories": [
+        "mcp",
+        "integration"
+      ],
+      "priority": 88,
+      "featured": true,
+      "package": {
+        "registry": "npm",
+        "name": "dsh-windows-mcp"
+      },
+      "repository": {
+        "url": "https://github.com/helloHub1212/dsh-windows-mcp"
+      },
+      "description": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge.",
+      "latestVersion": "0.2.13",
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "mcp",
+        "model-context-protocol",
+        "windows",
+        "windows-mcp",
+        "automation",
+        "computer-use",
+        "ui-automation",
+        "screenshot"
+      ],
+      "homepage": "https://github.com/helloHub1212/dsh-windows-mcp",
+      "publisher": {
+        "name": "hellonpm1212"
+      }
+    },
+    {
+      "name": "dsh-better-sidebar",
+      "displayName": "增强侧边栏",
+      "summary": "把文件树、编辑器、变更、任务与侧边聊天合成一列，每个会话独立配置，并向其他插件暴露侧边栏标签服务。",
+      "categories": [
+        "ui"
+      ],
+      "priority": 86,
+      "package": {
+        "registry": "npm",
+        "name": "dsh-better-sidebar"
+      },
+      "repository": {
+        "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
+      },
+      "description": "Better Sidebar for DSH — file tree, editor, changes, tasks and side chat in one column, separate for every conversation. Configure it in Settings → Side card (bottom-left). Also exposes a service other plugins use to register sidebar tabs and file viewers",
+      "latestVersion": "0.33.0",
+      "license": "MIT",
+      "publisher": {
+        "name": "huanlin"
+      }
+    },
+    {
+      "name": "@nanmicoder/dsh-agent-teams",
+      "displayName": "Agent Teams",
+      "summary": "多智能体团队协作：队长、成员、带依赖的任务与消息，自然语言驱动，附带 Web 树状监控。",
+      "categories": [
+        "productivity"
+      ],
+      "priority": 84,
+      "package": {
+        "registry": "npm",
+        "name": "@nanmicoder/dsh-agent-teams"
+      },
+      "repository": {
+        "url": "https://github.com/NanmiCoder/dsh-agent-teams"
+      },
+      "description": "AgentTeams for DeepSeek Harness: multi-agent team collaboration (captain, members, tasks with dependencies, messaging) driven by natural language, with a tree monitor in the web GUI",
+      "latestVersion": "0.1.31",
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "agent-teams",
+        "multi-agent",
+        "subagent",
+        "ai-agent",
+        "llm"
+      ],
+      "homepage": "https://github.com/NanmiCoder/dsh-agent-teams",
+      "publisher": {
+        "name": "relakkes"
+      }
+    },
+    {
+      "name": "dsh-whale-widget",
+      "displayName": "余额小鲸鱼挂件",
+      "summary": "Web 界面右下角的 DeepSeek 余额小鲸鱼挂件，支持气泡序列、逐行样式、音效与动画自定义。",
+      "categories": [
+        "theme",
+        "ui"
+      ],
+      "priority": 82,
+      "package": {
+        "registry": "npm",
+        "name": "dsh-whale-widget"
+      },
+      "repository": {
+        "url": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget"
+      },
+      "description": "DSH Web 界面右下角的 DeepSeek 余额小鲸鱼挂件:余额/今日已用/峰谷定价、自定义泡泡点击序列(文本/余额/今日/峰谷/图片/随机语句与并列加权选择)、逐行样式与字体、悬浮快捷编辑、音效与每轮消耗、自定义角色/动图/音效、吸附与翻转自定义",
+      "latestVersion": "0.4.2",
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "balance",
+        "widget"
+      ],
+      "homepage": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget",
+      "publisher": {
+        "name": "meteornox"
+      }
+    },
+    {
+      "name": "@openviking/dsh-memory-plugin",
+      "displayName": "OpenViking 记忆",
+      "summary": "OpenViking 记忆与上下文 bundle，支持记忆自动召回。",
+      "categories": [
+        "memory"
+      ],
+      "priority": 80,
+      "package": {
+        "registry": "npm",
+        "name": "@openviking/dsh-memory-plugin"
+      },
+      "repository": {
+        "url": "https://github.com/volcengine/OpenViking",
+        "subdirectory": "examples/dsh-memory-plugin"
+      },
+      "description": "OpenViking memory and context bundle for DeepSeek Harness",
+      "latestVersion": "0.5.44",
+      "license": "Apache-2.0",
+      "keywords": [
+        "deepseek-harness",
+        "dsh",
+        "openviking",
+        "memory",
+        "context",
+        "auto-recall",
+        "auto-capture"
+      ],
+      "homepage": "https://github.com/volcengine/OpenViking",
+      "publisher": {
+        "name": "linqiang123"
+      }
+    },
+    {
+      "name": "dsh-context",
+      "displayName": "上下文洞察",
+      "summary": "上下文洞察与管理：上下文仪表盘与 /context 命令，帮助理解上下文构成。",
+      "categories": [
+        "devtools"
+      ],
+      "priority": 80,
+      "package": {
+        "registry": "npm",
+        "name": "dsh-context"
+      },
+      "repository": {
+        "url": "https://github.com/bowenliang123/dsh-context"
+      },
+      "description": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves.",
+      "latestVersion": "0.87.2",
+      "license": "Apache-2.0",
+      "keywords": [
+        "deepseek-harness",
+        "dsh",
+        "cordis",
+        "plugin",
+        "context",
+        "token",
+        "ui"
+      ],
+      "homepage": "https://github.com/bowenliang123/dsh-context",
+      "publisher": {
+        "name": "bowenliang123"
+      }
+    },
+    {
+      "name": "@wxg-prc-cpg/browser-skill-dsh-plugin",
+      "displayName": "BrowserSkill 浏览器自动化",
+      "summary": "把 BrowserSkill 的浏览器自动化能力（bsk_* 工具）暴露给模型。",
+      "categories": [
+        "integration"
+      ],
+      "priority": 78,
+      "package": {
+        "registry": "npm",
+        "name": "@wxg-prc-cpg/browser-skill-dsh-plugin"
+      },
+      "repository": {
+        "url": "https://github.com/Tencent/BrowserSkill",
+        "subdirectory": "packages/dsh-plugin-browserskill"
+      },
+      "description": "DeepSeek Harness tool plugin that exposes BrowserSkill browser automation (bsk_* tools) to the model",
+      "latestVersion": "0.5.0",
+      "license": "MIT",
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "browserskill",
+        "browser-automation"
+      ],
+      "homepage": "https://github.com/Tencent/BrowserSkill/tree/main/packages/dsh-plugin-browserskill",
+      "publisher": {
+        "name": "wxg-prc-cpg"
+      }
+    },
+    {
+      "name": "dsh-remote",
+      "displayName": "SSH 远程工作区",
+      "summary": "跨主机的 SSH 远程工作区：远程文件浏览编辑、递归搜索、终端与 Git diff。",
+      "categories": [
+        "integration"
+      ],
+      "priority": 78,
+      "package": {
+        "registry": "npm",
+        "name": "dsh-remote"
+      },
+      "repository": {
+        "url": "https://github.com/flymysql/dsh-remote"
+      },
+      "description": "SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout.",
+      "latestVersion": "1.5.0",
+      "license": "MIT",
+      "keywords": [
+        "deepseek-harness",
+        "dsh",
+        "sandbox",
+        "terminal",
+        "dsh-plugin",
+        "remote",
+        "ssh",
+        "tunnel",
+        "plugin",
+        "remote-workspace",
+        "remote-development",
+        "sftp"
+      ],
+      "homepage": "https://flymysql.github.io/dsh-remote/",
+      "publisher": {
+        "name": "flymysql"
+      }
+    },
+    {
+      "name": "@tt-a1i/archify-dsh",
+      "displayName": "Archify 架构图技能",
+      "summary": "Archify 架构图技能的 DSH 技能包，输出带动效的自包含 HTML 图表。",
+      "categories": [
+        "skill"
+      ],
+      "priority": 76,
+      "package": {
+        "registry": "npm",
+        "name": "@tt-a1i/archify-dsh"
+      },
+      "repository": {
+        "url": "https://github.com/tt-a1i/archify",
+        "subdirectory": "integrations/deepseek-harness"
+      },
+      "description": "Opt-in DeepSeek Harness Skill-only bundle for the Archify architecture-diagram skill.",
+      "latestVersion": "1.2.0",
+      "license": "MIT",
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "agent-skill",
+        "architecture-diagram"
+      ],
+      "homepage": "https://github.com/tt-a1i/archify/tree/main/integrations/deepseek-harness",
+      "publisher": {
+        "name": "tt-a1i"
+      }
+    },
+    {
+      "name": "dsh-mcp-connector",
+      "displayName": "MCP 数据连接器",
+      "summary": "连接企业、金融、法律、专利与研究数据的 MCP 连接器，可管理授权与检索。",
+      "categories": [
+        "mcp",
+        "integration"
+      ],
+      "priority": 76,
+      "package": {
+        "registry": "npm",
+        "name": "dsh-mcp-connector"
+      },
+      "repository": {
+        "url": "https://github.com/duhu2000/dsh-mcp-connector"
+      },
+      "description": "MCP Connector for DeepSeek Harness: a data marketplace connecting enterprise, financial, legal, patent and research data. Manage authorization, search tools and troubleshoot MCP connections. Supports OAuth, API keys and HTTP/stdio.",
+      "latestVersion": "0.2.122",
+      "license": "MIT",
+      "keywords": [
+        "deepseek-harness",
+        "deepseek",
+        "harness",
+        "dsh",
+        "dsh-plugin",
+        "cordis",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "mcp-connector",
+        "mcp-marketplace",
+        "model-context-protocol",
+        "mcp-hub",
+        "mcp-manager",
+        "mcp-registry",
+        "mcp-tools"
+      ],
+      "homepage": "https://github.com/duhu2000/dsh-mcp-connector",
+      "publisher": {
+        "name": "duhu2000"
+      }
+    },
+    {
+      "name": "@liustack/modlens",
+      "displayName": "ModLens 视觉插件",
+      "summary": "为纯文本 LLM 提供视觉能力（OCR / 截图理解），由免费 Antigravity CLI 驱动。",
+      "categories": [
+        "integration"
+      ],
+      "priority": 74,
+      "package": {
+        "registry": "npm",
+        "name": "@liustack/modlens"
+      },
+      "repository": {
+        "url": "https://github.com/liustack/modlens"
+      },
+      "description": "Plug-in vision for text-only LLMs, powered by the free Antigravity CLI",
+      "latestVersion": "3.27.6",
+      "license": "MIT",
+      "keywords": [
+        "cli",
+        "vision",
+        "ocr",
+        "antigravity",
+        "agent-skill",
+        "claude-code",
+        "skill",
+        "image-to-text",
+        "multimodal",
+        "modlens"
+      ],
+      "homepage": "https://github.com/liustack/modlens",
+      "publisher": {
+        "name": "liustack"
+      }
+    },
+    {
+      "name": "dsh-pet",
+      "displayName": "桌面宠物",
+      "summary": "蓝色大肥鱼桌面宠物，会陪你唠嗑、打理余额钱包。",
+      "categories": [
+        "theme"
+      ],
+      "priority": 70,
+      "package": {
+        "registry": "npm",
+        "name": "dsh-pet"
+      },
+      "repository": {
+        "url": "https://github.com/PC2005-cloud/dsh-pet"
+      },
+      "description": "吃白饭的蓝色大肥鱼，赖在 DeepSeek Harness 里不走了。平时爱玩魔方、爱吃各种零食、偶尔打个盹，闲不住就在桌面上溜达两圈，被你拖来甩去也照旧赖着；你忙起来它跟着忙前忙后，也会帮你打理余额钱包，闲下来爱碎碎念，还乐意陪你唠两句。",
+      "latestVersion": "0.4.9",
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "desktop-pet",
+        "pet",
+        "floating-widget",
+        "web-ui",
+        "cordis",
+        "react"
+      ],
+      "homepage": "https://github.com/PC2005-cloud/dsh-pet",
+      "publisher": {
+        "name": "pc2005-cloud"
+      }
+    },
+    {
+      "name": "dsh-ops",
+      "displayName": "运维工具",
+      "summary": "Windows / Linux / macOS 原生文件与 PTC 工具，附带 Windows 专用 Bash 载荷与宿主 PowerShell 集成。",
+      "categories": [
+        "devtools"
+      ],
+      "priority": 68,
+      "package": {
+        "registry": "npm",
+        "name": "dsh-ops"
+      },
+      "repository": {
+        "url": "https://github.com/T-Auto/dsh-ops"
+      },
+      "description": "Native file and PTC tools for DSH on Windows x64, Linux x64 and macOS arm64/x64; Windows-only optional Bash payload and host PowerShell integration",
+      "latestVersion": "0.5.5",
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "repository-tools"
+      ],
+      "homepage": "https://github.com/T-Auto/dsh-ops",
+      "publisher": {
+        "name": "autofx"
+      }
+    },
+    {
+      "name": "dsh-screenshot-board",
+      "displayName": "截图批注板",
+      "summary": "截图批注、修改任务与 Agent 交接工作台。",
+      "categories": [
+        "productivity"
+      ],
+      "priority": 66,
+      "package": {
+        "registry": "npm",
+        "name": "dsh-screenshot-board"
+      },
+      "description": "截图批注、修改任务与 Agent 交接工作台",
+      "latestVersion": "0.2.0",
+      "license": "MIT",
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "screenshot",
+        "annotation"
+      ],
+      "publisher": {
+        "name": "zouxiabang"
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+# 部署 Cloudflare Worker（长期可用的标准来源）。
+#
+# 需要在仓库 Settings -> Secrets and variables -> Actions 配置：
+#   secrets.CLOUDFLARE_API_TOKEN   Cloudflare API Token（含 Workers Scripts:Edit 权限）
+#   secrets.CLOUDFLARE_ACCOUNT_ID  Cloudflare Account ID
+#
+# 部署完成后 manifest URL 为：
+#   https://<worker-name>.<subdomain>.workers.dev/catalog-source.json
+# 每次 dist 更新（build.yml 提交后）或因 worker/lib 变更后，本工作流会重新构建并部署。
+# 如果暂时不想自动部署，可以在仓库 Actions 里禁用本工作流；也可以手动 workflow_dispatch。
+name: deploy-worker
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "worker/**"
+      - "lib/**"
+      - "dist/**"
+      - "wrangler.toml"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/deploy-worker.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-worker
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+
+      - name: Install dev dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Rebuild catalog (dist/catalog.mjs is bundled into the Worker)
+        env:
+          CATALOG_ORIGIN: ${{ vars.CATALOG_ORIGIN || 'https://example.workers.dev' }}
+        run: node scripts/build.mjs --origin "$CATALOG_ORIGIN"
+
+      - name: Validate before deploy
+        run: node scripts/validate.mjs
+
+      - name: Deploy to Cloudflare Workers
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy
+          workingDirectory: .

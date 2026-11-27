@@ -1,0 +1,21 @@
+# 依赖
+node_modules/
+
+# 构建与部署产生的临时文件
+.cache/
+.tmp/
+*.log
+.wrangler/
+
+# 调研原始抓取数据（体积大，不入库；结论见 research/markets.md）
+research/raw/
+
+# 本地覆盖
+.env
+.env.local
+
+# 操作系统杂项
+.DS_Store
+Thumbs.db
+
+# 注意：dist/ 需要提交（作为静态托管产物，以及 Worker 的构建输入）

@@ -1,0 +1,77 @@
+# 定时 / 手动重新生成目录，并提交 dist 与 BUILD-REPORT.md。
+#
+# 可选：在仓库 Settings -> Secrets and variables -> Actions -> Variables 设置
+#   CATALOG_ORIGIN = https://<你的 worker 或自定义域名>
+# 未设置时使用占位 origin https://example.workers.dev（dist 里的静态 manifest 用占位值；
+# Worker/preview 运行时都会按真实请求 origin 动态生成 manifest，因此不影响动态来源）。
+name: build-catalog
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "scripts/**"
+      - "lib/**"
+      - "contract/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/build.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-catalog
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+
+      - name: Install dev dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Build catalog
+        env:
+          CATALOG_ORIGIN: ${{ vars.CATALOG_ORIGIN || 'https://example.workers.dev' }}
+        run: node scripts/build.mjs --origin "$CATALOG_ORIGIN"
+
+      - name: Validate contract and business rules
+        run: node scripts/validate.mjs
+
+      - name: Smoke test preview and worker
+        run: npm test
+
+      - name: Commit regenerated catalog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist BUILD-REPORT.md
+          if git diff --cached --quiet; then
+            echo "catalog unchanged"
+          else
+            git commit -m "chore: rebuild DSH market catalog"
+            git push
+          fi
+
+      - name: Upload catalog artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalog-dist
+          path: dist/
+          retention-days: 14
