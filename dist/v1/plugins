@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-02T04:05:47.489Z",
-  "revision": "sha256:2178dc9a658c8cd6aac649d9dc31f1a439c5f8e2b6c06cd764fdfc7c18cca2f4",
+  "generatedAt": "2026-12-03T04:05:49.515Z",
+  "revision": "sha256:7e652bf3efc73d9503bcb8eeaad1bcd34bed173ab41cbda91953e697e40ba0b7",
   "items": [
     {
       "id": "npm:dshmarket",
@@ -10,7 +10,7 @@
       "summary": "DSH 里的可视化插件市场：浏览、搜索并一键安装社区插件。",
       "description": "The plugin market inside DSH: a Settings page to browse and search the full community catalog by category, with confirmed one-click installs and an installed-plugins view. ｜ 装在 DSH 里的插件市场：设置页内逛/搜全部社区插件，按分类筛选，确认后一键安装，已装插件一目了然。",
       "homepage": "https://dshmarket.com/",
-      "latestVersion": "1.85.2",
+      "latestVersion": "1.86.0",
       "license": "MIT",
       "categories": [
         "devtools",
@@ -35,14 +35,14 @@
       "publisher": {
         "name": "fkysly"
       },
-      "updatedAt": "2026-12-01T16:52:02.874Z"
+      "updatedAt": "2026-12-03T02:52:40.563Z"
     },
     {
       "id": "npm:dsh-windows-mcp",
       "name": "dsh-windows-mcp",
       "displayName": "Windows 桌面自动化",
       "summary": "通过官方 MCP 客户端桥接 CursorTouch/Windows-MCP，提供截图、UI 自动化、输入、剪贴板、进程与注册表能力。",
-      "description": "Bridges the CursorTouch/Windows-MCP desktop automation server into DSH through the official MCP client bridge, registering its screenshot, UI tree snapshot,… ｜ 通过官方 MCP 客户端桥接层把 CursorTouch/Windows-MCP 桌面自动化服务器接入 DSH，把截屏、UI 树快照、鼠标键盘输入、剪贴板、进程与注册表等工具注册成 mcp__windows__* 供模型调用，并附带 windows_mcp_doctor 诊断工具；Computer Use…",
+      "description": "Bridges DeepSeek Harness to CursorTouch/Windows-MCP for Windows desktop automation, with an off-by-default Computer Use switch and installer. ｜ 将 DeepSeek Harness 接入 CursorTouch/Windows-MCP，实现 Windows 桌面自动化，并提供默认关闭的 Computer Use 开关与应用内依赖安装器。",
       "homepage": "https://github.com/helloHub1212/dsh-windows-mcp",
       "latestVersion": "0.2.15",
       "license": "MIT",
@@ -81,43 +81,6 @@
       "updatedAt": "2026-11-30T12:43:51.747Z"
     },
     {
-      "id": "npm:dsh-context",
-      "name": "dsh-context",
-      "displayName": "上下文洞察",
-      "summary": "上下文洞察与管理：上下文仪表盘与 /context 命令，帮助理解上下文构成。",
-      "description": "Adds a Context Insight panel to the DeepSeek Harness web UI showing what the model's context window currently holds and how it evolved: composition against window size, per-request history, compaction and injection events, and message-level token counts. ｜ 为 DeepSeek Harness 网页界面添加上下文洞察面板，展示模型上下文窗口当前的构成与演变过程：各部分占比与窗口大小对照、按请求的历史趋势、压缩与注入事件，以及消息级 token 统计。",
-      "homepage": "https://github.com/bowenliang123/dsh-context",
-      "latestVersion": "0.90.0",
-      "license": "Apache-2.0",
-      "categories": [
-        "devtools",
-        "ui",
-        "memory"
-      ],
-      "keywords": [
-        "deepseek-harness",
-        "dsh",
-        "cordis",
-        "plugin",
-        "context",
-        "token",
-        "ui",
-        "cordis-plugin",
-        "dsh-external"
-      ],
-      "repository": {
-        "url": "https://github.com/bowenliang123/dsh-context"
-      },
-      "package": {
-        "registry": "npm",
-        "name": "dsh-context"
-      },
-      "publisher": {
-        "name": "bowenliang123"
-      },
-      "updatedAt": "2026-12-01T19:09:55.000Z"
-    },
-    {
       "id": "npm:dsh-whale-widget",
       "name": "dsh-whale-widget",
       "displayName": "余额小鲸鱼挂件",
@@ -150,7 +113,79 @@
       "publisher": {
         "name": "meteornox"
       },
-      "updatedAt": "2026-12-01T23:17:10.000Z"
+      "updatedAt": "2026-12-02T16:03:56.000Z"
+    },
+    {
+      "id": "npm:dsh-context",
+      "name": "dsh-context",
+      "displayName": "上下文洞察",
+      "summary": "上下文洞察与管理：上下文仪表盘与 /context 命令，帮助理解上下文构成。",
+      "description": "Adds a Context Insight panel to the DeepSeek Harness web UI showing what the model's context window currently holds and how it evolved: composition against window size, per-request history, compaction and injection events, and message-level token counts. ｜ 为 DeepSeek Harness 网页界面添加上下文洞察面板，展示模型上下文窗口当前的构成与演变过程：各部分占比与窗口大小对照、按请求的历史趋势、压缩与注入事件，以及消息级 token 统计。",
+      "homepage": "https://github.com/bowenliang123/dsh-context",
+      "latestVersion": "0.90.1",
+      "license": "Apache-2.0",
+      "categories": [
+        "devtools",
+        "ui",
+        "memory"
+      ],
+      "keywords": [
+        "deepseek-harness",
+        "dsh",
+        "cordis",
+        "plugin",
+        "context",
+        "token",
+        "ui",
+        "cordis-plugin",
+        "dsh-external"
+      ],
+      "repository": {
+        "url": "https://github.com/bowenliang123/dsh-context"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-context"
+      },
+      "publisher": {
+        "name": "bowenliang123"
+      },
+      "updatedAt": "2026-12-02T18:39:34.220Z"
+    },
+    {
+      "id": "npm:@nanmicoder/dsh-agent-teams",
+      "name": "@nanmicoder/dsh-agent-teams",
+      "displayName": "Agent Teams",
+      "summary": "多智能体团队协作：队长、成员、带依赖的任务与消息，自然语言驱动，附带 Web 树状监控。",
+      "description": "AgentTeams for DeepSeek Harness: multi-agent team collaboration (captain, members, tasks with dependencies, messaging) driven by natural language, with a tree monitor in the web GUI",
+      "homepage": "https://github.com/NanmiCoder/dsh-agent-teams",
+      "latestVersion": "0.1.32",
+      "license": "MIT",
+      "categories": [
+        "productivity",
+        "ui"
+      ],
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "agent-teams",
+        "multi-agent",
+        "subagent",
+        "ai-agent",
+        "llm"
+      ],
+      "repository": {
+        "url": "https://github.com/nanmicoder/dsh-agent-teams"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "@nanmicoder/dsh-agent-teams"
+      },
+      "publisher": {
+        "name": "relakkes"
+      },
+      "updatedAt": "2026-12-02T14:54:35.000Z"
     },
     {
       "id": "npm:dsh-better-sidebar",
@@ -178,49 +213,45 @@
       "publisher": {
         "name": "huanlin"
       },
-      "updatedAt": "2026-12-01T20:31:33.000Z"
+      "updatedAt": "2026-12-02T14:50:28.000Z"
     },
     {
-      "id": "npm:dsh-remote",
-      "name": "dsh-remote",
-      "displayName": "SSH 远程工作区",
-      "summary": "跨主机的 SSH 远程工作区：远程文件浏览编辑、递归搜索、终端与 Git diff。",
-      "description": "Multi-machine remote workspace: manage many SSH hosts, pick a local or remote workspace in the native Add-workspace flow (system folder chooser / local path / remote dir browse), mirror a remote workspace to a real local folder, and operate it with rw_* tools. ｜ 多机远程工作区：管理多台 SSH 主机，在原生「添加工作区」流程里选本机系统文件夹或远程目录，把远程工作区镜像成真实本地文件夹并用 rw_* 工具操作。",
-      "homepage": "https://flymysql.github.io/dsh-remote/",
-      "latestVersion": "1.6.5",
+      "id": "npm:dsh-plugin-wallpaper-engine",
+      "name": "dsh-plugin-wallpaper-engine",
+      "displayName": "Wallpaper Engine 壁纸背景",
+      "summary": "把本机 Wallpaper Engine 壁纸渲染进 DSH Web GUI 背景，支持多个滑动条调整壁纸效果。",
+      "description": "Requires DeepSeek Harness 0.1.5-rc.1+ (DSH Desktop >= 2.0.7) and dsh-better-sidebar >= 0.19.0 - update both before installing or updating this plugin. Plays… ｜ 前置要求：DeepSeek Harness 0.1.5-rc.1+（DSH Desktop ≥ 2.0.7）且 dsh-better-sidebar ≥ 0.19.0，安装或更新本插件前请先更新两者。把本机 Wallpaper Engine 的 Video/Web 壁纸实时播放到聊天界面后方，Scene…",
+      "homepage": "https://github.com/elysia395/dsh-wallpaper-engine",
+      "latestVersion": "1.5.1",
       "license": "MIT",
       "categories": [
-        "integration",
-        "devtools"
+        "ui",
+        "theme"
       ],
       "keywords": [
-        "deepseek-harness",
         "dsh",
-        "sandbox",
-        "terminal",
         "dsh-plugin",
-        "remote",
-        "ssh",
-        "tunnel",
-        "plugin",
-        "remote-workspace",
-        "remote-development",
-        "sftp",
-        "agent-tools",
-        "developer-tools",
-        "ide"
+        "deepseek-harness",
+        "wallpaper",
+        "wallpaper-engine",
+        "theme",
+        "background",
+        "dsh-plugin-market",
+        "liquid-glass",
+        "webgl"
       ],
       "repository": {
-        "url": "https://github.com/flymysql/dsh-remote"
+        "url": "https://github.com/elysia395/dsh-wallpaper-engine"
       },
       "package": {
         "registry": "npm",
-        "name": "dsh-remote"
+        "name": "dsh-plugin-wallpaper-engine"
       },
       "publisher": {
-        "name": "flymysql"
+        "name": "elysia395",
+        "url": "https://github.com/elysia395"
       },
-      "updatedAt": "2026-12-01T23:34:34.000Z"
+      "updatedAt": "2026-12-02T15:32:03.000Z"
     },
     {
       "id": "npm:dsh-connect-workbuddy",
@@ -229,7 +260,7 @@
       "summary": "把本机登录的 WorkBuddy 模型（国内版与国际版）接入 DSH：自动读取积分倍率，支持逐模型图片输入。",
       "description": "Connects locally signed-in WorkBuddy models, CN and international alike, to DSH, reading each model's credit multiplier from the upstream catalog on every… ｜ 将本机登录的 WorkBuddy 模型（国内版与国际版）接入 DSH，每次刷新按上游目录读取每个模型的积分倍率，支持逐模型图片输入开关、带自动换号的账号池、手动每日签到，以及卡片与输入框里的只读积分胶囊读数。",
       "homepage": "https://github.com/dingminhua/dsh-connect-workbuddy",
-      "latestVersion": "5.35.2",
+      "latestVersion": "5.36.1",
       "license": "MIT",
       "categories": [
         "integration"
@@ -254,7 +285,7 @@
         "name": "dingminhua",
         "url": "https://github.com/dingminhua"
       },
-      "updatedAt": "2026-12-01T18:42:52.000Z"
+      "updatedAt": "2026-12-02T15:14:59.000Z"
     },
     {
       "id": "npm:dsh-free-search",
@@ -263,7 +294,7 @@
       "summary": "给 DSH 接入 42 个搜索/抓取引擎（Bing、DuckDuckGo、AnySearch、SearXNG 等），无需 API Key 即可联网检索。",
       "description": "Free web search for DSH with 42 engines: 6 keyless (DuckDuckGo, Bing, SearXNG, Degoog, AnySearch), 6 key-or-keyless tiers (Exa, Tavily, Keenable, Firecrawl,… ｜ DSH 免费搜索插件，共 42 个引擎：6 个免 key 引擎（DuckDuckGo、Bing、SearXNG、Degoog、AnySearch）、6 个 key 与免 key 双档引擎（Exa、Tavily、Keenable、Firecrawl、Parallel、You.com）、5 个 HTML 搜索页，以及从…",
       "homepage": "https://github.com/DDDMUC/dsh-free-search",
-      "latestVersion": "0.9.95",
+      "latestVersion": "0.9.96",
       "license": "MIT",
       "categories": [
         "devtools",
@@ -287,6 +318,7 @@
         "serply",
         "outcrawl",
         "specstream",
+        "tapline",
         "search",
         "free",
         "brave",
@@ -301,8 +333,7 @@
         "doubao",
         "volcengine",
         "volcano",
-        "zhihu",
-        "mcp"
+        "zhihu"
       ],
       "repository": {
         "url": "https://github.com/dddmuc/dsh-free-search"
@@ -315,7 +346,7 @@
         "name": "dddmuc",
         "url": "https://github.com/dddmuc"
       },
-      "updatedAt": "2026-12-01T20:16:52.000Z"
+      "updatedAt": "2026-12-02T15:38:54.000Z"
     },
     {
       "id": "npm:@openviking/dsh-memory-plugin",
@@ -324,7 +355,7 @@
       "summary": "OpenViking 记忆与上下文 bundle，支持记忆自动召回。",
       "description": "Unifies long-term memory, knowledge retrieval, and skills into a self-evolving context database for agents. ｜ 整合长期记忆、知识检索与技能，为智能体提供自演进的上下文数据库。",
       "homepage": "https://github.com/volcengine/OpenViking",
-      "latestVersion": "0.5.44",
+      "latestVersion": "1.0.0",
       "license": "Apache-2.0",
       "categories": [
         "memory"
@@ -349,7 +380,7 @@
       "publisher": {
         "name": "linqiang123"
       },
-      "updatedAt": "2026-12-01T23:44:42.000Z"
+      "updatedAt": "2026-12-02T16:12:46.000Z"
     },
     {
       "id": "npm:@tt-a1i/archify-dsh",
@@ -380,7 +411,7 @@
       "publisher": {
         "name": "tt-a1i"
       },
-      "updatedAt": "2026-12-01T23:46:14.000Z"
+      "updatedAt": "2026-12-02T16:22:32.000Z"
     },
     {
       "id": "npm:dsh-mnemon",
@@ -441,85 +472,43 @@
         "name": "omdsh-dev",
         "url": "https://github.com/omdsh-dev"
       },
-      "updatedAt": "2026-12-01T23:08:52.000Z"
+      "updatedAt": "2026-12-02T11:57:56.000Z"
     },
     {
-      "id": "npm:@nanmicoder/dsh-agent-teams",
-      "name": "@nanmicoder/dsh-agent-teams",
-      "displayName": "Agent Teams",
-      "summary": "多智能体团队协作：队长、成员、带依赖的任务与消息，自然语言驱动，附带 Web 树状监控。",
-      "description": "AgentTeams for DeepSeek Harness: multi-agent team collaboration (captain, members, tasks with dependencies, messaging) driven by natural language, with a tree monitor in the web GUI",
-      "homepage": "https://github.com/NanmiCoder/dsh-agent-teams",
-      "latestVersion": "0.1.32",
-      "license": "MIT",
-      "categories": [
-        "productivity",
-        "ui"
-      ],
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "agent-teams",
-        "multi-agent",
-        "subagent",
-        "ai-agent",
-        "llm"
-      ],
-      "repository": {
-        "url": "https://github.com/nanmicoder/dsh-agent-teams"
-      },
-      "package": {
-        "registry": "npm",
-        "name": "@nanmicoder/dsh-agent-teams"
-      },
-      "publisher": {
-        "name": "relakkes"
-      },
-      "updatedAt": "2026-12-01T15:15:38.000Z"
-    },
-    {
-      "id": "npm:@liustack/modlens",
-      "name": "@liustack/modlens",
-      "displayName": "ModLens 视觉插件",
-      "summary": "为纯文本 LLM 提供视觉能力（OCR / 截图理解），由免费 Antigravity CLI 驱动。",
-      "description": "A vision plugin that gives text-only coding agents image understanding via OCR, layout, and semantic analysis. ｜ 为纯文本编码助手提供图像理解，粘贴图片即可输出含OCR、版面和语义的结构化JSON。",
-      "homepage": "https://github.com/liustack/modlens",
-      "latestVersion": "3.27.6",
+      "id": "npm:ds-harness-remote",
+      "name": "ds-harness-remote",
+      "displayName": "P2P 加密远程访问",
+      "summary": "基于 P2P 的端到端加密远程访问，让 DSH、CodeX、Claude 等运行环境在异地安全可达。",
+      "description": "基于 DeepSeek Harness 插件机制的多端远程访问方案，让桌面端与 Android 端安全连接并操作远程 Harness。（A multi-device remote access solution built on the DeepSeek Harness plugin system, enabling desktop and Android clients to securely connect to and operate a remote Harness.） ｜ 支持从桌面或安卓设备安全远程连接并操作 Harness。",
+      "homepage": "https://github.com/liguobao/ds-harness-remote",
+      "latestVersion": "0.6.9",
       "license": "MIT",
       "categories": [
         "integration",
-        "devtools",
-        "productivity"
+        "devtools"
       ],
       "keywords": [
-        "cli",
-        "vision",
-        "ocr",
-        "antigravity",
-        "agent-skill",
-        "claude-code",
-        "skill",
-        "image-to-text",
-        "multimodal",
-        "modlens",
-        "agent-skills",
-        "claude-skills",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
         "codex",
-        "cordis",
-        "glm"
+        "remote-development",
+        "end-to-end-encryption",
+        "webrtc"
       ],
       "repository": {
-        "url": "https://github.com/liustack/modlens"
+        "url": "https://github.com/liguobao/ds-harness-remote"
       },
       "package": {
         "registry": "npm",
-        "name": "@liustack/modlens"
+        "name": "ds-harness-remote"
       },
       "publisher": {
-        "name": "liustack"
+        "name": "liguobao",
+        "url": "https://github.com/liguobao"
       },
-      "updatedAt": "2026-12-01T22:47:47.000Z"
+      "updatedAt": "2026-12-02T15:53:10.000Z"
     },
     {
       "id": "npm:@xmanrui/dsh-im",
@@ -528,7 +517,7 @@
       "summary": "把微信、飞书、企微、钉钉、QQ、Telegram、WhatsApp、Slack、Discord、Matrix 接入 DSH。",
       "description": "Connects IM bots to DeepSeek Harness via QR code or credentials across eight chat platforms. ｜ 通过扫码或机器人凭据把IM机器人接入DeepSeek Harness（支持飞书、微信、钉钉、企业微信、QQ、Telegram、Discord和WhatsApp）。 Connect IM bots to DeepSeek Harness via QR code or credentials (8 channels).",
       "homepage": "https://github.com/xmanrui/dsh-im",
-      "latestVersion": "5.10.0",
+      "latestVersion": "5.11.0",
       "license": "MIT",
       "categories": [
         "integration"
@@ -571,45 +560,173 @@
         "name": "xmanrui",
         "url": "https://github.com/xmanrui"
       },
-      "updatedAt": "2026-12-01T23:12:52.000Z"
+      "updatedAt": "2026-12-02T19:30:48.039Z"
     },
     {
-      "id": "npm:dsh-plugin-wallpaper-engine",
-      "name": "dsh-plugin-wallpaper-engine",
-      "displayName": "Wallpaper Engine 壁纸背景",
-      "summary": "把本机 Wallpaper Engine 壁纸渲染进 DSH Web GUI 背景，支持多个滑动条调整壁纸效果。",
-      "description": "Wallpaper Engine backgrounds for the DSH web GUI: render your local Wallpaper Engine wallpapers behind the chat — Scene and Web in real time through the bundled WebWallGL engine, Video played directly — with iOS-style liquid glass, adjustable blur/scrim/b",
-      "homepage": "https://github.com/elysia395/dsh-wallpaper-engine",
-      "latestVersion": "1.5.1",
+      "id": "npm:@liustack/modlens",
+      "name": "@liustack/modlens",
+      "displayName": "ModLens 视觉插件",
+      "summary": "为纯文本 LLM 提供视觉能力（OCR / 截图理解），由免费 Antigravity CLI 驱动。",
+      "description": "A vision plugin that gives text-only coding agents image understanding via OCR, layout, and semantic analysis. ｜ 为纯文本编码助手提供图像理解，粘贴图片即可输出含OCR、版面和语义的结构化JSON。",
+      "homepage": "https://github.com/liustack/modlens",
+      "latestVersion": "3.27.6",
       "license": "MIT",
       "categories": [
+        "integration",
+        "devtools",
+        "productivity"
+      ],
+      "keywords": [
+        "cli",
+        "vision",
+        "ocr",
+        "antigravity",
+        "agent-skill",
+        "claude-code",
+        "skill",
+        "image-to-text",
+        "multimodal",
+        "modlens",
+        "agent-skills",
+        "claude-skills",
+        "codex",
+        "cordis",
+        "glm"
+      ],
+      "repository": {
+        "url": "https://github.com/liustack/modlens"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "@liustack/modlens"
+      },
+      "publisher": {
+        "name": "liustack"
+      },
+      "updatedAt": "2026-12-02T12:38:46.000Z"
+    },
+    {
+      "id": "npm:dsh-computer-use-win",
+      "name": "dsh-computer-use-win",
+      "displayName": "Windows Computer Use",
+      "summary": "Windows 计算机使用能力：MCP stdio 服务加 PowerShell UIA 工具，让 agent 能看屏并点击操作桌面应用。",
+      "description": "Lets the DSH agent operate your Windows apps and web pages: it reads controls through UI Automation, clicks, types, captures the screen and reads text with… ｜ 让 DSH 的 agent 直接操作你的 Windows 桌面程序和网页：用 UI Automation 读控件，点击、输入、截图、识别文字；网页在它自己的浏览器里后台完成，不动你的鼠标；需要用鼠标键盘时屏幕会提示，按 Esc 立刻停下。",
+      "homepage": "https://github.com/Yu-tao-Li/dsh-computer-use-win",
+      "latestVersion": "0.6.7",
+      "license": "MIT",
+      "categories": [
+        "devtools",
+        "mcp",
         "ui",
-        "theme"
+        "productivity"
+      ],
+      "keywords": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "mcp",
+        "computer-use",
+        "windows",
+        "uia",
+        "desktop-automation"
+      ],
+      "repository": {
+        "url": "https://github.com/yu-tao-li/dsh-computer-use-win"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-computer-use-win"
+      },
+      "publisher": {
+        "name": "yu-tao-li",
+        "url": "https://github.com/yu-tao-li"
+      },
+      "updatedAt": "2026-12-02T15:33:05.000Z"
+    },
+    {
+      "id": "npm:dsh-remote",
+      "name": "dsh-remote",
+      "displayName": "SSH 远程工作区",
+      "summary": "跨主机的 SSH 远程工作区：远程文件浏览编辑、递归搜索、终端与 Git diff。",
+      "description": "Multi-machine remote workspace: manage many SSH hosts, pick a local or remote workspace in the native Add-workspace flow (system folder chooser / local path / remote dir browse), mirror a remote workspace to a real local folder, and operate it with rw_* tools. ｜ 多机远程工作区：管理多台 SSH 主机，在原生「添加工作区」流程里选本机系统文件夹或远程目录，把远程工作区镜像成真实本地文件夹并用 rw_* 工具操作。",
+      "homepage": "https://flymysql.github.io/dsh-remote/",
+      "latestVersion": "1.6.5",
+      "license": "MIT",
+      "categories": [
+        "integration",
+        "devtools"
+      ],
+      "keywords": [
+        "deepseek-harness",
+        "dsh",
+        "sandbox",
+        "terminal",
+        "dsh-plugin",
+        "remote",
+        "ssh",
+        "tunnel",
+        "plugin",
+        "remote-workspace",
+        "remote-development",
+        "sftp",
+        "agent-tools",
+        "developer-tools",
+        "ide"
+      ],
+      "repository": {
+        "url": "https://github.com/flymysql/dsh-remote"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-remote"
+      },
+      "publisher": {
+        "name": "flymysql"
+      },
+      "updatedAt": "2026-12-02T15:52:51.000Z"
+    },
+    {
+      "id": "npm:dsh-mobile-plugin",
+      "name": "dsh-mobile-plugin",
+      "displayName": "DSH 移动端接入",
+      "summary": "提供移动 API（/api/mobile/v1）与中继客户端，让手机 App/浏览器安全访问桌面端 DSH。",
+      "description": "The DeepSeek Harness app lets you use the DeepSeek Harness on this computer or server from your phone. Phones and tablets both work, on Android and iOS. On… ｜ DeepSeek Harness App 让你在手机上使用这台电脑或服务器上的 DeepSeek Harness。手机和平板都能用，安卓和苹果都支持。在手机上可以继续对话、查看文件、管理插件，也可以从正在用的这一台连上其他几台上的 DeepSeek Harness，分别打开来用。",
+      "homepage": "https://github.com/WNLUO/dsh-mobile-plugin",
+      "latestVersion": "0.5.156",
+      "license": "MIT",
+      "categories": [
+        "integration"
       ],
       "keywords": [
         "dsh",
         "dsh-plugin",
         "deepseek-harness",
-        "wallpaper",
-        "wallpaper-engine",
-        "theme",
-        "background",
-        "dsh-plugin-market",
-        "liquid-glass",
-        "webgl"
+        "deepseek-harness-plugin",
+        "cordis-plugin",
+        "plugin",
+        "mobile",
+        "remote-control",
+        "headless",
+        "relay",
+        "tunnel",
+        "lan",
+        "android",
+        "ios",
+        "ai-agent",
+        "cordis"
       ],
       "repository": {
-        "url": "https://github.com/elysia395/dsh-wallpaper-engine"
+        "url": "https://github.com/wnluo/dsh-mobile-plugin"
       },
       "package": {
         "registry": "npm",
-        "name": "dsh-plugin-wallpaper-engine"
+        "name": "dsh-mobile-plugin"
       },
       "publisher": {
-        "name": "elysia395",
-        "url": "https://github.com/elysia395"
+        "name": "wnluo",
+        "url": "https://github.com/wnluo"
       },
-      "updatedAt": "2026-12-02T04:02:04.832Z"
+      "updatedAt": "2026-12-02T16:19:35.075Z"
     },
     {
       "id": "npm:@wxg-prc-cpg/browser-skill-dsh-plugin",
@@ -643,7 +760,7 @@
       "publisher": {
         "name": "wxg-prc-cpg"
       },
-      "updatedAt": "2026-12-01T18:55:40.000Z"
+      "updatedAt": "2026-12-02T15:52:03.000Z"
     },
     {
       "id": "npm:dsh-pet",
@@ -679,7 +796,7 @@
       "publisher": {
         "name": "pc2005-cloud"
       },
-      "updatedAt": "2026-12-01T22:56:23.000Z"
+      "updatedAt": "2026-12-02T16:15:30.000Z"
     },
     {
       "id": "npm:dsh-agy-link",
@@ -688,7 +805,7 @@
       "summary": "通过本机 agy CLI 把 Google Antigravity 的 Gemini/Claude 模型流式接入 DSH。",
       "description": "Google Antigravity (agy CLI) models for DSH — streaming chat with Gemini/Claude/GPT-OSS subscriptions, native tool cards, thinking turns, and in-GUI Google… ｜ 将 Google Antigravity (agy CLI) 接入 DSH：无 API Key 使用 Gemini/Claude/GPT-OSS 订阅模型，支持流式对话、原生工具卡片、思考轮次注记及 Web 界面 Google OAuth 扫码登录。",
       "homepage": "https://github.com/amlyczz/dsh-agy-link",
-      "latestVersion": "0.6.123",
+      "latestVersion": "0.6.127",
       "license": "MIT",
       "categories": [
         "integration",
@@ -714,7 +831,7 @@
         "name": "amlyczz",
         "url": "https://github.com/amlyczz"
       },
-      "updatedAt": "2026-12-02T02:52:59.790Z"
+      "updatedAt": "2026-12-02T11:35:03.991Z"
     },
     {
       "id": "npm:@liustack/modsearch",
@@ -759,81 +876,44 @@
         "name": "liustack",
         "url": "https://github.com/liustack"
       },
-      "updatedAt": "2026-12-01T12:40:04.000Z"
+      "updatedAt": "2026-12-02T13:51:12.000Z"
     },
     {
-      "id": "npm:ds-harness-remote",
-      "name": "ds-harness-remote",
-      "displayName": "P2P 加密远程访问",
-      "summary": "基于 P2P 的端到端加密远程访问，让 DSH、CodeX、Claude 等运行环境在异地安全可达。",
-      "description": "基于 DeepSeek Harness 插件机制的多端远程访问方案，让桌面端与 Android 端安全连接并操作远程 Harness。（A multi-device remote access solution built on the DeepSeek Harness plugin system, enabling desktop and Android clients to securely connect to and operate a remote Harness.） ｜ 支持从桌面或安卓设备安全远程连接并操作 Harness。",
-      "homepage": "https://github.com/liguobao/ds-harness-remote",
-      "latestVersion": "0.6.9",
-      "license": "MIT",
+      "id": "npm:@michengai/dsh-skills-manager",
+      "name": "@michengai/dsh-skills-manager",
+      "displayName": "技能管理器",
+      "summary": "在 DSH 中统一加载并安全管理本机 Agent Skills，组织技能集合。",
+      "description": "Manages local DeepSeek Harness skills in Settings and shows shared Agent skills as read-only. ｜ 在设置里管理本地 DSH 技能，并只读查看公共 Agent 技能。",
+      "homepage": "https://github.com/MichengAI/dsh-skills-manager",
+      "latestVersion": "1.5.7",
+      "license": "Apache-2.0",
       "categories": [
-        "integration",
+        "skill",
         "devtools"
       ],
       "keywords": [
-        "deepseek",
         "deepseek-harness",
         "dsh",
         "dsh-plugin",
-        "codex",
-        "remote-development",
-        "end-to-end-encryption",
-        "webrtc"
+        "skill",
+        "skills",
+        "agent",
+        "agent-skills",
+        "ai-agent",
+        "cordis"
       ],
       "repository": {
-        "url": "https://github.com/liguobao/ds-harness-remote"
+        "url": "https://github.com/michengai/dsh-skills-manager"
       },
       "package": {
         "registry": "npm",
-        "name": "ds-harness-remote"
+        "name": "@michengai/dsh-skills-manager"
       },
       "publisher": {
-        "name": "liguobao",
-        "url": "https://github.com/liguobao"
+        "name": "michengai",
+        "url": "https://github.com/michengai"
       },
-      "updatedAt": "2026-12-01T21:58:20.000Z"
-    },
-    {
-      "id": "npm:dsh-univer-office",
-      "name": "dsh-univer-office",
-      "displayName": "Univer 在线表格文档",
-      "summary": "DSH 与 Univer 集成：内置协作网关与查看器，可在会话里内嵌编辑表格与文档。",
-      "description": "Create, edit, inspect, and deliver spreadsheets, documents, presentations, databases, and canvases in DeepSeek Harness, with live preview and worktree review. ｜ 在 DeepSeek Harness 中创建、编辑、检查和交付表格、文档、演示文稿、多维表格和画布，支持实时预览与 worktree 审阅。",
-      "homepage": "https://github.com/dream-num/dsh-univer-office",
-      "latestVersion": "0.6.2",
-      "license": "Apache-2.0",
-      "categories": [
-        "productivity",
-        "devtools",
-        "integration"
-      ],
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "univer",
-        "spreadsheet",
-        "preview",
-        "worktree",
-        "office",
-        "office-harness"
-      ],
-      "repository": {
-        "url": "https://github.com/dream-num/dsh-univer-office"
-      },
-      "package": {
-        "registry": "npm",
-        "name": "dsh-univer-office"
-      },
-      "publisher": {
-        "name": "dream-num",
-        "url": "https://github.com/dream-num"
-      },
-      "updatedAt": "2026-12-01T22:06:16.000Z"
+      "updatedAt": "2026-12-02T03:06:03.000Z"
     },
     {
       "id": "npm:dsh-image-gen",
@@ -842,7 +922,7 @@
       "summary": "把类 ChatGPT 的图片生成接入 DSH：支持 Gemini、OpenAI、Seedream 等图像模型。",
       "description": "Generates image candidates, supports conversational character card editing, scenario mode, and material extraction for text-based games. ｜ 生成候选项，支持对话式人物卡编辑、剧本模式与素材抽取。",
       "homepage": "https://github.com/shanliuling/dsh-image-gen",
-      "latestVersion": "0.12.4",
+      "latestVersion": "0.12.5",
       "license": "Apache-2.0",
       "categories": [
         "productivity",
@@ -882,50 +962,45 @@
         "name": "shanliuling",
         "url": "https://github.com/shanliuling"
       },
-      "updatedAt": "2026-12-01T23:47:28.000Z"
+      "updatedAt": "2026-12-02T14:47:31.000Z"
     },
     {
-      "id": "npm:dsh-mobile-plugin",
-      "name": "dsh-mobile-plugin",
-      "displayName": "DSH 移动端接入",
-      "summary": "提供移动 API（/api/mobile/v1）与中继客户端，让手机 App/浏览器安全访问桌面端 DSH。",
-      "description": "The DeepSeek Harness app lets you use the DeepSeek Harness on this computer or server from your phone. Phones and tablets both work, on Android and iOS. On… ｜ DeepSeek Harness App 让你在手机上使用这台电脑或服务器上的 DeepSeek Harness。手机和平板都能用，安卓和苹果都支持。在手机上可以继续对话、查看文件、管理插件，也可以从正在用的这一台连上其他几台上的 DeepSeek Harness，分别打开来用。",
-      "homepage": "https://github.com/WNLUO/dsh-mobile-plugin",
-      "latestVersion": "0.5.154",
-      "license": "MIT",
+      "id": "npm:dsh-univer-office",
+      "name": "dsh-univer-office",
+      "displayName": "Univer 在线表格文档",
+      "summary": "DSH 与 Univer 集成：内置协作网关与查看器，可在会话里内嵌编辑表格与文档。",
+      "description": "Create, edit, inspect, and deliver spreadsheets, documents, presentations, databases, and canvases in DeepSeek Harness, with live preview and worktree review. ｜ 在 DeepSeek Harness 中创建、编辑、检查和交付表格、文档、演示文稿、多维表格和画布，支持实时预览与 worktree 审阅。",
+      "homepage": "https://github.com/dream-num/dsh-univer-office",
+      "latestVersion": "0.6.2",
+      "license": "Apache-2.0",
       "categories": [
+        "productivity",
+        "devtools",
         "integration"
       ],
       "keywords": [
         "dsh",
         "dsh-plugin",
         "deepseek-harness",
-        "deepseek-harness-plugin",
-        "cordis-plugin",
-        "plugin",
-        "mobile",
-        "remote-control",
-        "headless",
-        "relay",
-        "tunnel",
-        "lan",
-        "android",
-        "ios",
-        "ai-agent",
-        "cordis"
+        "univer",
+        "spreadsheet",
+        "preview",
+        "worktree",
+        "office",
+        "office-harness"
       ],
       "repository": {
-        "url": "https://github.com/wnluo/dsh-mobile-plugin"
+        "url": "https://github.com/dream-num/dsh-univer-office"
       },
       "package": {
         "registry": "npm",
-        "name": "dsh-mobile-plugin"
+        "name": "dsh-univer-office"
       },
       "publisher": {
-        "name": "wnluo",
-        "url": "https://github.com/wnluo"
+        "name": "dream-num",
+        "url": "https://github.com/dream-num"
       },
-      "updatedAt": "2026-12-02T03:52:43.296Z"
+      "updatedAt": "2026-12-02T15:36:14.000Z"
     },
     {
       "id": "npm:dsh-mcp-connector",
@@ -1027,7 +1102,7 @@
         "name": "ccch1mneyyy",
         "url": "https://github.com/ccch1mneyyy"
       },
-      "updatedAt": "2026-12-01T23:58:14.000Z"
+      "updatedAt": "2026-12-02T15:27:59.000Z"
     },
     {
       "id": "npm:dsh-meme",
@@ -1063,45 +1138,7 @@
         "name": "yyh-001",
         "url": "https://github.com/yyh-001"
       },
-      "updatedAt": "2026-12-01T05:51:43.000Z"
-    },
-    {
-      "id": "npm:dsh-computer-use-win",
-      "name": "dsh-computer-use-win",
-      "displayName": "Windows Computer Use",
-      "summary": "Windows 计算机使用能力：MCP stdio 服务加 PowerShell UIA 工具，让 agent 能看屏并点击操作桌面应用。",
-      "description": "Windows computer use for DeepSeek Harness: an MCP stdio server + PowerShell UIA backend, bridged into DSH via @deepseek-ai/dsh-mcp-client. Read/act on real Windows desktop apps (UI Automation tree, screenshots, typed input, OCR, window management).",
-      "homepage": "https://github.com/Yu-tao-Li/dsh-computer-use-win",
-      "latestVersion": "0.6.7",
-      "license": "MIT",
-      "categories": [
-        "devtools",
-        "mcp",
-        "ui",
-        "productivity"
-      ],
-      "keywords": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "mcp",
-        "computer-use",
-        "windows",
-        "uia",
-        "desktop-automation"
-      ],
-      "repository": {
-        "url": "https://github.com/yu-tao-li/dsh-computer-use-win"
-      },
-      "package": {
-        "registry": "npm",
-        "name": "dsh-computer-use-win"
-      },
-      "publisher": {
-        "name": "yu-tao-li",
-        "url": "https://github.com/yu-tao-li"
-      },
-      "updatedAt": "2026-12-01T22:13:41.449Z"
+      "updatedAt": "2026-12-02T02:21:28.000Z"
     },
     {
       "id": "npm:@tencent-connect/dsh-qqbot",
@@ -1137,7 +1174,50 @@
         "name": "tencent-connect",
         "url": "https://github.com/tencent-connect"
       },
-      "updatedAt": "2026-12-01T19:23:03.000Z"
+      "updatedAt": "2026-12-02T15:15:06.000Z"
+    },
+    {
+      "id": "npm:dsh-codex-subscription",
+      "name": "dsh-codex-subscription",
+      "displayName": "Codex 订阅接入",
+      "summary": "用 OAuth 把 ChatGPT/Codex 订阅接入 DSH，带配额管理与安全边界。",
+      "description": "Integrates ChatGPT/Codex subscription as a provider for DeepSeek Harness, supporting OAuth login, subscription search, and quota display. ｜ 在 DeepSeek Harness 中直接使用 ChatGPT/Codex 订阅，无需 OpenAI API Key 或 Codex CLI，支持 OAuth 登录、订阅搜索与额度显示 | ChatGPT/Codex subscription plugin for DSH",
+      "homepage": "https://github.com/WSL043/dsh-codex-subscription",
+      "latestVersion": "3.2.38",
+      "license": "MIT",
+      "categories": [
+        "integration"
+      ],
+      "keywords": [
+        "dsh-plugin",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "openai-codex",
+        "chatgpt-oauth",
+        "chatgpt",
+        "chatgpt-plus",
+        "subscription",
+        "quota",
+        "quota-reset",
+        "fast-mode",
+        "usage",
+        "oauth",
+        "web-search",
+        "image-generation"
+      ],
+      "repository": {
+        "url": "https://github.com/wsl043/dsh-codex-subscription"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-codex-subscription"
+      },
+      "publisher": {
+        "name": "wsl043",
+        "url": "https://github.com/wsl043"
+      },
+      "updatedAt": "2026-12-02T15:29:44.000Z"
     },
     {
       "id": "npm:dsh-plugin",
@@ -1180,43 +1260,7 @@
         "name": "dshplugin",
         "url": "https://github.com/dshplugin"
       },
-      "updatedAt": "2026-12-01T06:49:55.000Z"
-    },
-    {
-      "id": "npm:@michengai/dsh-skills-manager",
-      "name": "@michengai/dsh-skills-manager",
-      "displayName": "技能管理器",
-      "summary": "在 DSH 中统一加载并安全管理本机 Agent Skills，组织技能集合。",
-      "description": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH",
-      "homepage": "https://github.com/MichengAI/dsh-skills-manager",
-      "latestVersion": "1.5.7",
-      "license": "Apache-2.0",
-      "categories": [
-        "skill"
-      ],
-      "keywords": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "skill",
-        "skills",
-        "agent",
-        "agent-skills",
-        "ai-agent",
-        "cordis"
-      ],
-      "repository": {
-        "url": "https://github.com/michengai/dsh-skills-manager"
-      },
-      "package": {
-        "registry": "npm",
-        "name": "@michengai/dsh-skills-manager"
-      },
-      "publisher": {
-        "name": "michengai",
-        "url": "https://github.com/michengai"
-      },
-      "updatedAt": "2026-12-01T22:37:40.000Z"
+      "updatedAt": "2026-12-02T11:49:33.000Z"
     },
     {
       "id": "npm:dsh-ppt",
@@ -1269,7 +1313,7 @@
         "name": "stardustlc666",
         "url": "https://github.com/stardustlc666"
       },
-      "updatedAt": "2026-12-01T12:57:01.000Z"
+      "updatedAt": "2026-12-02T14:35:37.000Z"
     },
     {
       "id": "npm:@michengai/dsh-archive-manager",
@@ -1309,48 +1353,7 @@
         "name": "michengai",
         "url": "https://github.com/michengai"
       },
-      "updatedAt": "2026-12-01T20:02:31.000Z"
-    },
-    {
-      "id": "npm:dsh-claude-style",
-      "name": "dsh-claude-style",
-      "displayName": "Claude Code 风格主题",
-      "summary": "把 DSH Web GUI 换成 Claude Code Desktop 风格的主题与交互细节。",
-      "description": "Claude Code Desktop look-and-feel for the DSH Web GUI — ivory/warm-black dual canvas, clay accent, three-font typography, permission segmented control and… ｜ 为 DSH Web GUI 复刻 Claude Code Desktop 的视觉与交互——象牙白/暖黑双画布、陶烬橙强调色、三字体排版、权限分段控件与品牌切换，以 CSS 覆盖与客户端 DOM override 实现。",
-      "homepage": "https://github.com/Nwflower/dsh-claude-style",
-      "latestVersion": "0.22.6",
-      "license": "MIT",
-      "categories": [
-        "ui",
-        "theme"
-      ],
-      "keywords": [
-        "dsh",
-        "deepseek-harness",
-        "dsh-plugin",
-        "cordis",
-        "web-ui",
-        "theme",
-        "claude",
-        "claude-code",
-        "desktop-theme",
-        "anthropic",
-        "editorial",
-        "claude-desktop",
-        "dark-mode"
-      ],
-      "repository": {
-        "url": "https://github.com/nwflower/dsh-claude-style"
-      },
-      "package": {
-        "registry": "npm",
-        "name": "dsh-claude-style"
-      },
-      "publisher": {
-        "name": "nwflower",
-        "url": "https://github.com/nwflower"
-      },
-      "updatedAt": "2026-11-30T09:51:05.301Z"
+      "updatedAt": "2026-12-02T12:24:23.000Z"
     },
     {
       "id": "npm:dsh-genui",
@@ -1397,252 +1400,11 @@
       "updatedAt": "2026-11-28T13:38:06.000Z"
     },
     {
-      "id": "npm:@anionex/dsh-vision-toolkit",
-      "name": "@anionex/dsh-vision-toolkit",
-      "displayName": "视觉工具包",
-      "summary": "一键给纯文本模型加视觉能力：粘贴图片即可看图问答、多图比较、长图 OCR 与截图理解。",
-      "description": "One-command install and free to use; paste an image to see and ask. Provides a nearly seamless multimodal experience for text-only models, supporting image Q&A, multi-image comparison, long-screenshot OCR, screenshot-to-UI restoration, element grounding, pixel diff, and more. ｜ 一键安装、免费使用；粘贴图片即可看图问答。为纯文本模型提供近乎无缝的多模态体验，支持图片问答、多图比较、长图 OCR、截图到前端 UI 还原、元素定位、像素对比等。",
-      "homepage": "https://agent-vision.anionex.me/",
-      "latestVersion": "0.1.54",
-      "license": "MIT",
-      "categories": [
-        "devtools",
-        "skill",
-        "ui",
-        "integration",
-        "productivity"
-      ],
-      "keywords": [
-        "deepseek",
-        "deepseek-harness",
-        "agent-vision-toolkit",
-        "agent-skills",
-        "text-only-llm",
-        "vision-language-model",
-        "vision-tools",
-        "vision-skills",
-        "computer-vision",
-        "ocr",
-        "ui-restoration",
-        "screenshot-testing",
-        "gui-automation"
-      ],
-      "repository": {
-        "url": "https://github.com/anionex/dsh-vision-toolkit"
-      },
-      "package": {
-        "registry": "npm",
-        "name": "@anionex/dsh-vision-toolkit"
-      },
-      "publisher": {
-        "name": "anionex",
-        "url": "https://github.com/anionex"
-      },
-      "updatedAt": "2026-12-01T17:10:42.000Z"
-    },
-    {
-      "id": "npm:dsh-ops",
-      "name": "dsh-ops",
-      "displayName": "跨平台文件与 PTC 工具",
-      "summary": "为 DSH 提供 Windows x64、Linux x64 与 macOS 原生文件工具和 PTC 工具，补足跨平台文件操作与沙箱能力。",
-      "description": "Adds bash, PowerShell 7, and a suite of Rust-written high-performance tools to DSH on Windows to improve token efficiency. ｜ 为 Windows 上的 DSH 提供 bash、PowerShell 7 及一系列 Rust 编写的高性能工具，以提升 token 效率。",
-      "homepage": "https://github.com/T-Auto/dsh-ops",
-      "latestVersion": "0.5.7",
-      "license": "MIT",
-      "categories": [
-        "devtools",
-        "integration"
-      ],
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "repository-tools"
-      ],
-      "repository": {
-        "url": "https://github.com/t-auto/dsh-ops"
-      },
-      "package": {
-        "registry": "npm",
-        "name": "dsh-ops"
-      },
-      "publisher": {
-        "name": "t-auto",
-        "url": "https://github.com/t-auto"
-      },
-      "updatedAt": "2026-11-27T08:02:19.338Z"
-    },
-    {
-      "id": "npm:dsh-codex-subscription",
-      "name": "dsh-codex-subscription",
-      "displayName": "Codex 订阅接入",
-      "summary": "用 OAuth 把 ChatGPT/Codex 订阅接入 DSH，带配额管理与安全边界。",
-      "description": "Integrates ChatGPT/Codex subscription as a provider for DeepSeek Harness, supporting OAuth login, subscription search, and quota display. ｜ 在 DeepSeek Harness 中直接使用 ChatGPT/Codex 订阅，无需 OpenAI API Key 或 Codex CLI，支持 OAuth 登录、订阅搜索与额度显示 | ChatGPT/Codex subscription plugin for DSH",
-      "homepage": "https://github.com/WSL043/dsh-codex-subscription",
-      "latestVersion": "3.2.37",
-      "license": "MIT",
-      "categories": [
-        "integration"
-      ],
-      "keywords": [
-        "dsh-plugin",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "openai-codex",
-        "chatgpt-oauth",
-        "chatgpt",
-        "chatgpt-plus",
-        "subscription",
-        "quota",
-        "quota-reset",
-        "fast-mode",
-        "usage",
-        "oauth",
-        "web-search",
-        "image-generation"
-      ],
-      "repository": {
-        "url": "https://github.com/wsl043/dsh-codex-subscription"
-      },
-      "package": {
-        "registry": "npm",
-        "name": "dsh-codex-subscription"
-      },
-      "publisher": {
-        "name": "wsl043",
-        "url": "https://github.com/wsl043"
-      },
-      "updatedAt": "2026-12-01T16:30:33.582Z"
-    },
-    {
-      "id": "npm:dsh-agent-compare",
-      "name": "dsh-agent-compare",
-      "displayName": "多方案对比",
-      "summary": "让同一想法并行跑 2–4 个实现方案，比较回答、文件与网页，可盲选或公开对比后采纳。",
-      "description": "Compare 2-4 answers, files or live pages side by side in the DSH chat, with shared context, saved rationale and adoption review. ｜ 在 DSH 主对话中并排比较 2–4 版回答、文件或实时网页，同步上下文并保留选择理由与采纳审查。",
-      "homepage": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
-      "latestVersion": "3.6.1",
-      "license": "MIT",
-      "categories": [
-        "productivity",
-        "memory"
-      ],
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "parallel-agents",
-        "git-worktree",
-        "live-preview",
-        "blind-test",
-        "code-comparison",
-        "vite",
-        "react",
-        "frontend-tools",
-        "ab-testing",
-        "workflow",
-        "developer-tools"
-      ],
-      "repository": {
-        "url": "https://github.com/lijiaqi-ai-product-manager/dsh-agent-compare"
-      },
-      "package": {
-        "registry": "npm",
-        "name": "dsh-agent-compare"
-      },
-      "publisher": {
-        "name": "lijiaqi-ai-product-manager",
-        "url": "https://github.com/lijiaqi-ai-product-manager"
-      },
-      "updatedAt": "2026-12-02T02:51:03.601Z"
-    },
-    {
-      "id": "npm:dsh-remotion",
-      "name": "dsh-remotion",
-      "displayName": "React 视频创作台",
-      "summary": "DSH 的 React 视频创作工作台：多轨导演台、实时监看与 LED 矩阵，导出视频成片。",
-      "description": "Registers a Remotion skill for programmatic video creation using React, bundling 38 rule files for immediate use. ｜ DSH 视频创作技能插件：注册 Remotion 官方移植技能（React 编程式视频，38 个规则文件），安装即用。· Remotion skill plugin for DeepSeek Harness.",
-      "homepage": "https://github.com/STARDUSTLC666/dsh-remotion",
-      "latestVersion": "0.13.7",
-      "license": "MIT",
-      "categories": [
-        "productivity",
-        "skill",
-        "ui"
-      ],
-      "keywords": [
-        "dsh",
-        "deepseek-harness",
-        "plugin",
-        "skills",
-        "video",
-        "dsh-plugin",
-        "deepseek",
-        "ai-agent",
-        "remotion",
-        "react-video",
-        "mp4",
-        "video-generation",
-        "视频生成",
-        "agent-tools",
-        "llm-tools",
-        "motion-design",
-        "mp4-export",
-        "programmatic-video"
-      ],
-      "repository": {
-        "url": "https://github.com/stardustlc666/dsh-remotion"
-      },
-      "package": {
-        "registry": "npm",
-        "name": "dsh-remotion"
-      },
-      "publisher": {
-        "name": "stardustlc666",
-        "url": "https://github.com/stardustlc666"
-      },
-      "updatedAt": "2026-12-01T03:44:17.587Z"
-    },
-    {
-      "id": "npm:dsh-fish-memory",
-      "name": "dsh-fish-memory",
-      "displayName": "会淡忘的长期记忆",
-      "summary": "给会话一份会随时间淡忘的长期记忆，每条记忆都带时间衰减，更接近真实记忆。",
-      "description": "Gives DSH sessions a fading long-term memory: it selects what to keep, decays stale entries, and recalls with timestamps. ｜ 为 DSH 会话提供会淡忘的长期记忆：自动挑重点保存、按时间衰减，并在需要时带时间地回想起来。",
-      "homepage": "https://github.com/Yuuyuko-uu/dsh-fish-memory",
-      "latestVersion": "1.6.7",
-      "license": "SEE LICENSE IN LICENSE",
-      "categories": [
-        "memory"
-      ],
-      "keywords": [
-        "deepseek-harness",
-        "dsh-plugin",
-        "memory",
-        "long-term-memory",
-        "ai-companion",
-        "whale"
-      ],
-      "repository": {
-        "url": "https://github.com/yuuyuko-uu/dsh-fish-memory"
-      },
-      "package": {
-        "registry": "npm",
-        "name": "dsh-fish-memory"
-      },
-      "publisher": {
-        "name": "yuuyuko-uu",
-        "url": "https://github.com/yuuyuko-uu"
-      },
-      "updatedAt": "2026-11-25T12:22:36.287Z"
-    },
-    {
       "id": "npm:dsh-notify-me",
       "name": "dsh-notify-me",
       "displayName": "系统通知与提醒",
       "summary": "离开 DSH 页面也能收到提醒：需要操作或后台完成时发系统通知、标题标记与提示音，并支持审批快捷裁决。",
-      "description": "Desktop plugin that sends a reminder when the agent needs your input or a reply finishes. ｜ 桌面插件，当代理需要您的输入或回复完成时发送提醒。",
+      "description": "Sends a system notification, a sound and a tab-title marker when an approval, plan review or question needs your answer, or a background reply finishes; the… ｜ DSH 通知提醒插件：当审批、方案确认或提问需要你回应，或后台回复、任务跑完时，用系统通知、提示音和标签页标题提醒你；点击通知可回到对应会话，设置页可开关提醒、调节音量、切换中英通知语言。",
       "homepage": "https://github.com/chromoany/dsh-notify-me",
       "latestVersion": "1.28.7",
       "license": "MIT",
@@ -1697,6 +1459,225 @@
       "updatedAt": "2026-12-01T14:23:59.903Z"
     },
     {
+      "id": "npm:dsh-ops",
+      "name": "dsh-ops",
+      "displayName": "跨平台文件与 PTC 工具",
+      "summary": "为 DSH 提供 Windows x64、Linux x64 与 macOS 原生文件工具和 PTC 工具，补足跨平台文件操作与沙箱能力。",
+      "description": "Adds bash, PowerShell 7, and a suite of Rust-written high-performance tools to DSH on Windows to improve token efficiency. ｜ 为 Windows 上的 DSH 提供 bash、PowerShell 7 及一系列 Rust 编写的高性能工具，以提升 token 效率。",
+      "homepage": "https://github.com/T-Auto/dsh-ops",
+      "latestVersion": "0.5.7",
+      "license": "MIT",
+      "categories": [
+        "devtools",
+        "integration"
+      ],
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "repository-tools"
+      ],
+      "repository": {
+        "url": "https://github.com/t-auto/dsh-ops"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-ops"
+      },
+      "publisher": {
+        "name": "t-auto",
+        "url": "https://github.com/t-auto"
+      },
+      "updatedAt": "2026-11-27T08:02:19.338Z"
+    },
+    {
+      "id": "npm:dsh-unlag",
+      "name": "dsh-unlag",
+      "displayName": "桌面端刷新与热重载",
+      "summary": "给 DSH 桌面端加自己的刷新按钮：改插件不用重启，卡顿时可一键刷新且不影响进行中的会话。",
+      "description": "The desktop app has its own refresh button. Edited a plugin but a run is still going? Refresh. Window sluggish after hours of use? Refresh. One button fixes… ｜ DSH 桌面端自己的刷新按钮。开发插件要重启，可手里还有任务在跑？刷新一下！开久了页面越来越卡？刷新一下！一个按钮解决这些烦恼，正在进行的会话、排队消息和草稿都不受影响。",
+      "homepage": "https://github.com/regrevia/dsh-unlag",
+      "latestVersion": "1.17.15",
+      "license": "MIT",
+      "categories": [
+        "devtools",
+        "ui"
+      ],
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "cordis",
+        "hot-reload",
+        "hmr"
+      ],
+      "repository": {
+        "url": "https://github.com/regrevia/dsh-unlag"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-unlag"
+      },
+      "publisher": {
+        "name": "regrevia",
+        "url": "https://github.com/regrevia"
+      },
+      "updatedAt": "2026-12-02T09:02:59.308Z"
+    },
+    {
+      "id": "npm:dsh-agent-compare",
+      "name": "dsh-agent-compare",
+      "displayName": "多方案对比",
+      "summary": "让同一想法并行跑 2–4 个实现方案，比较回答、文件与网页，可盲选或公开对比后采纳。",
+      "description": "Compare 2-4 answers, files or live pages side by side in the DSH chat, with shared context, saved rationale and adoption review. ｜ 在 DSH 主对话中并排比较 2–4 版回答、文件或实时网页，同步上下文并保留选择理由与采纳审查。",
+      "homepage": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
+      "latestVersion": "3.6.1",
+      "license": "MIT",
+      "categories": [
+        "productivity",
+        "memory"
+      ],
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "parallel-agents",
+        "git-worktree",
+        "live-preview",
+        "blind-test",
+        "code-comparison",
+        "vite",
+        "react",
+        "frontend-tools",
+        "ab-testing",
+        "workflow",
+        "developer-tools"
+      ],
+      "repository": {
+        "url": "https://github.com/lijiaqi-ai-product-manager/dsh-agent-compare"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-agent-compare"
+      },
+      "publisher": {
+        "name": "lijiaqi-ai-product-manager",
+        "url": "https://github.com/lijiaqi-ai-product-manager"
+      },
+      "updatedAt": "2026-12-02T02:51:03.601Z"
+    },
+    {
+      "id": "npm:dsh-remotion",
+      "name": "dsh-remotion",
+      "displayName": "React 视频创作台",
+      "summary": "DSH 的 React 视频创作工作台：多轨导演台、实时监看与 LED 矩阵，导出视频成片。",
+      "description": "Registers a Remotion skill for programmatic video creation using React, bundling 38 rule files for immediate use. ｜ DSH 视频创作技能插件：注册 Remotion 官方移植技能（React 编程式视频，38 个规则文件），安装即用。· Remotion skill plugin for DeepSeek Harness.",
+      "homepage": "https://github.com/STARDUSTLC666/dsh-remotion",
+      "latestVersion": "0.13.8",
+      "license": "MIT",
+      "categories": [
+        "productivity",
+        "skill",
+        "ui"
+      ],
+      "keywords": [
+        "dsh",
+        "deepseek-harness",
+        "plugin",
+        "skills",
+        "video",
+        "dsh-plugin",
+        "deepseek",
+        "ai-agent",
+        "remotion",
+        "react-video",
+        "mp4",
+        "video-generation",
+        "视频生成",
+        "agent-tools",
+        "llm-tools",
+        "motion-design",
+        "mp4-export",
+        "programmatic-video"
+      ],
+      "repository": {
+        "url": "https://github.com/stardustlc666/dsh-remotion"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-remotion"
+      },
+      "publisher": {
+        "name": "stardustlc666",
+        "url": "https://github.com/stardustlc666"
+      },
+      "updatedAt": "2026-12-02T16:44:20.971Z"
+    },
+    {
+      "id": "npm:dsh-claude-style",
+      "name": "dsh-claude-style",
+      "displayName": "Claude Code 风格主题",
+      "summary": "把 DSH Web GUI 换成 Claude Code Desktop 风格的主题与交互细节。",
+      "description": "A Claude Code desktop theme that restyles the DeepSeek Harness web GUI with Claude-inspired colors and dark mode. ｜ 为 DeepSeek Harness 网页 GUI 打造的 Claude Code 桌面主题，提供 Claude 风格配色与深色模式。",
+      "homepage": "https://github.com/Nwflower/dsh-claude-style",
+      "latestVersion": "0.22.6",
+      "license": "MIT",
+      "categories": [
+        "ui",
+        "theme"
+      ],
+      "keywords": [
+        "dsh",
+        "deepseek-harness",
+        "dsh-plugin",
+        "cordis",
+        "web-ui",
+        "theme",
+        "claude",
+        "claude-code",
+        "desktop-theme",
+        "anthropic",
+        "editorial",
+        "claude-desktop",
+        "dark-mode"
+      ],
+      "repository": {
+        "url": "https://github.com/nwflower/dsh-claude-style"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-claude-style"
+      },
+      "publisher": {
+        "name": "nwflower",
+        "url": "https://github.com/nwflower"
+      },
+      "updatedAt": "2026-11-30T09:51:05.301Z"
+    },
+    {
+      "id": "npm:@anionex/dsh-vision-toolkit",
+      "name": "@anionex/dsh-vision-toolkit",
+      "displayName": "视觉工具包",
+      "summary": "一键给纯文本模型加视觉能力：粘贴图片即可看图问答、多图比较、长图 OCR 与截图理解。",
+      "description": "One-command install and free to use; paste an image to see and ask. Provides a nearly seamless multimodal experience for text-only models, supporting image Q&A, multi-image comparison, long-screenshot OCR, screenshot-to-UI restoration, element grounding, pixel diff, and more. ｜ 一键安装、免费使用；粘贴图片即可看图问答。为纯文本模型提供近乎无缝的多模态体验，支持图片问答、多图比较、长图 OCR、截图到前端 UI 还原、元素定位、像素对比等。",
+      "latestVersion": "0.1.54",
+      "license": "MIT",
+      "categories": [
+        "devtools"
+      ],
+      "repository": {
+        "url": "https://github.com/anionex/dsh-vision-toolkit"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "@anionex/dsh-vision-toolkit"
+      },
+      "publisher": {
+        "name": "anionex",
+        "url": "https://github.com/anionex"
+      },
+      "updatedAt": "2026-12-02T11:06:39.000Z"
+    },
+    {
       "id": "npm:@deepseek-ai/dsh-mcp-manager",
       "name": "@deepseek-ai/dsh-mcp-manager",
       "displayName": "MCP 服务器管理器",
@@ -1749,37 +1730,37 @@
       "updatedAt": "2026-08-12T20:35:38.660Z"
     },
     {
-      "id": "npm:dsh-unlag",
-      "name": "dsh-unlag",
-      "displayName": "桌面端刷新与热重载",
-      "summary": "给 DSH 桌面端加自己的刷新按钮：改插件不用重启，卡顿时可一键刷新且不影响进行中的会话。",
-      "description": "Rebuilds the DeepSeek Harness interface and hot-swaps plugin code in place without restarting, preserving active turns and drafts. ｜ 无需重启即可重建 DeepSeek Harness 界面并原地热替换插件代码，保留运行中的回合、排队消息和草稿。",
-      "homepage": "https://github.com/regrevia/dsh-unlag",
-      "latestVersion": "1.17.14",
-      "license": "MIT",
+      "id": "npm:dsh-fish-memory",
+      "name": "dsh-fish-memory",
+      "displayName": "会淡忘的长期记忆",
+      "summary": "给会话一份会随时间淡忘的长期记忆，每条记忆都带时间衰减，更接近真实记忆。",
+      "description": "Gives DSH sessions a fading long-term memory: it selects what to keep, decays stale entries, and recalls with timestamps. ｜ 为 DSH 会话提供会淡忘的长期记忆：自动挑重点保存、按时间衰减，并在需要时带时间地回想起来。",
+      "homepage": "https://github.com/Yuuyuko-uu/dsh-fish-memory",
+      "latestVersion": "1.6.7",
+      "license": "SEE LICENSE IN LICENSE",
       "categories": [
-        "devtools",
-        "ui"
+        "memory"
       ],
       "keywords": [
-        "dsh-plugin",
         "deepseek-harness",
-        "cordis",
-        "hot-reload",
-        "hmr"
+        "dsh-plugin",
+        "memory",
+        "long-term-memory",
+        "ai-companion",
+        "whale"
       ],
       "repository": {
-        "url": "https://github.com/regrevia/dsh-unlag"
+        "url": "https://github.com/yuuyuko-uu/dsh-fish-memory"
       },
       "package": {
         "registry": "npm",
-        "name": "dsh-unlag"
+        "name": "dsh-fish-memory"
       },
       "publisher": {
-        "name": "regrevia",
-        "url": "https://github.com/regrevia"
+        "name": "yuuyuko-uu",
+        "url": "https://github.com/yuuyuko-uu"
       },
-      "updatedAt": "2026-12-01T20:40:21.001Z"
+      "updatedAt": "2026-11-25T12:22:36.287Z"
     },
     {
       "id": "npm:dsh-m",
@@ -1849,6 +1830,44 @@
       "updatedAt": "2026-11-27T15:11:40.549Z"
     },
     {
+      "id": "npm:dsh-perm-gate",
+      "name": "dsh-perm-gate",
+      "displayName": "权限门禁",
+      "summary": "适配 DSH 0.1.5 线的权限门禁插件，用单一自足实现收紧工具审批。",
+      "description": "Shipped with cc-safety-net-style mechanical safety-net rules appended; supports both no-model and model-assisted security review, in modes such as 自动审查… ｜ 已追加 cc-safety-net 风格的机械安全网规则，同时支持无模型、有模型辅助方式的安全审查，模式为自动审查、机械直通等。P0–P4 确定性优先权限门控，含 Permissive 档位、学习沉淀与审批历史 UI；凭据/受保护路径硬拒绝，内部只读工具自动放行。",
+      "homepage": "https://github.com/drscrewdriver/dsh-perm-gate",
+      "latestVersion": "5.10.3",
+      "license": "MIT",
+      "categories": [
+        "devtools"
+      ],
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "permission",
+        "permission-gate",
+        "allowlist",
+        "denylist",
+        "sandbox",
+        "permissive",
+        "approval",
+        "ai-safety"
+      ],
+      "repository": {
+        "url": "https://github.com/drscrewdriver/dsh-perm-gate"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-perm-gate"
+      },
+      "publisher": {
+        "name": "drscrewdriver",
+        "url": "https://github.com/drscrewdriver"
+      },
+      "updatedAt": "2026-12-02T03:23:24.843Z"
+    },
+    {
       "id": "npm:@deepseek-ai/dsh-cua",
       "name": "@deepseek-ai/dsh-cua",
       "displayName": "Computer Use 工具",
@@ -1876,102 +1895,65 @@
       "updatedAt": "2026-10-14T12:39:24.650Z"
     },
     {
-      "id": "npm:@marsken/dsh-studio",
-      "name": "@marsken/dsh-studio",
-      "displayName": "DSH Studio 角色工作区",
-      "summary": "基于角色的多智能体工作区（产品、架构、开发等），按角色组织协作流程。",
-      "description": "Role-based multi-agent board for the software lifecycle - product, architect, dev and QA agents pick up cards, a design-review gate blocks unreviewed work,… ｜ 角色化的多智能体研发生命周期看板：产品/架构/研发/测试各自认领卡片，设计评审闸门拦住未评审的开发，用例按套件回归，效能按专家度量。所有 HTTP 路由都过 DSH 的 Host/Origin 栅栏并要求已认证的浏览器会话；只有匿名自助提单入口例外，且它只能提交。",
-      "homepage": "https://github.com/marsken88/dsh-studio",
-      "latestVersion": "0.24.1",
-      "license": "Apache-2.0",
-      "categories": [
-        "productivity",
-        "devtools"
-      ],
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "ai-agents",
-        "kanban",
-        "multi-agent",
-        "requirements",
-        "regression"
-      ],
-      "repository": {
-        "url": "https://github.com/marsken88/dsh-studio"
-      },
-      "package": {
-        "registry": "npm",
-        "name": "@marsken/dsh-studio"
-      },
-      "publisher": {
-        "name": "marsken88",
-        "url": "https://github.com/marsken88"
-      },
-      "updatedAt": "2026-12-01T14:20:04.683Z"
-    },
-    {
-      "id": "npm:dsh-boot-suite",
-      "name": "dsh-boot-suite",
-      "displayName": "启动动画套件",
-      "summary": "两幕启动动画（暖白档案与鲸鱼娘睁眼），支持导入视频/图片、三段转场与配音音色。",
-      "description": "Startup animation and chat wallpaper plugin for DeepSeek Harness: a two-act boot animation with custom animation import and three configurable transitions… ｜ DeepSeek Harness 开机动画 + 聊天壁纸插件：两幕冷启动动画，支持导入自定义动画与三段自定义转场（第一幕入场、两幕衔接、第二幕退场）；聊天背景支持静态底图与静音循环视频（识别壁纸引擎项目文件夹、自定义视频目录、随机轮换、单个删除）。",
-      "homepage": "https://github.com/LeeRolling/dsh-boot-suite",
-      "latestVersion": "2.16.18",
+      "id": "npm:dsh-tidy-display",
+      "name": "dsh-tidy-display",
+      "displayName": "阅读视图与消息轨道",
+      "summary": "更安静的 DSH 界面：阅读视图、消息轨道与智能高亮，长对话阅读更省力。",
+      "description": "Honest merge of two community plugins into one calmer display: the streaming reading view from dsh-better-display (fork) and the message rail from… ｜ 诚实说明：将两个社区插件合并为一个更安静的显示层——流式阅读视图来自 dsh-better-display（fork），消息轨道来自 dsh-tidychat。为主题爱好者把思考正文与工具调用输出包裹进半透明消息泡泡框，避免文字直接铺在复杂壁纸或皮肤上难以分辨。已在 DSH 0.1.0-0.2.0 各 rc…",
+      "homepage": "https://github.com/drscrewdriver/dsh-tidy-display",
+      "latestVersion": "0.9.2",
       "license": "MIT",
       "categories": [
-        "ui",
-        "theme"
+        "ui"
       ],
       "keywords": [
-        "dsh",
-        "dsh-plugin",
         "deepseek-harness",
-        "deepseek-harness-desktop",
-        "startup",
-        "splash",
-        "boot-animation",
-        "wallpaper",
-        "background",
-        "intro",
-        "video"
+        "dsh",
+        "dsh-plugin",
+        "dshx",
+        "conversation",
+        "reasoning",
+        "streaming",
+        "accessibility"
       ],
       "repository": {
-        "url": "https://github.com/leerolling/dsh-boot-suite"
+        "url": "https://github.com/drscrewdriver/dsh-tidy-display"
       },
       "package": {
         "registry": "npm",
-        "name": "dsh-boot-suite"
+        "name": "dsh-tidy-display"
       },
       "publisher": {
-        "name": "leerolling",
-        "url": "https://github.com/leerolling"
+        "name": "drscrewdriver",
+        "url": "https://github.com/drscrewdriver"
       },
-      "updatedAt": "2026-11-30T14:43:31.265Z"
+      "updatedAt": "2026-12-02T03:23:29.919Z"
     },
     {
-      "id": "npm:dsh1024",
-      "name": "dsh1024",
-      "displayName": "1024 Store 官方商店插件",
-      "summary": "把 deepseek1024.com 的实时插件目录装进 DSH：设置页内搜索、按分类筛选、查看安装量与 GitHub 活跃度并直接安装。",
-      "description": "The DSH 1024Store client plugin: browse and search the live deepseek1024.com catalog from Settings, filter by category, confirmed one-click installs and uninstalls, plus self-update checks. ｜ DSH 1024Store 官方商店插件：设置页内浏览/搜索 deepseek1024.com 实时目录，按分类筛选，确认后一键安装/卸载，支持自更新检查。",
-      "latestVersion": "0.5.0",
-      "license": "MIT",
+      "id": "npm:@deepseek-ai/dsh-hooks-codex",
+      "name": "@deepseek-ai/dsh-hooks-codex",
+      "displayName": "Codex Hooks 桥接",
+      "summary": "桥接插件：在 DSH 拦截缝上直接运行 Codex hooks.json 钩子配置。",
+      "description": "Bridge plugin: run a Codex hooks.json hook config on the DeepSeek Harness interception seams",
+      "homepage": "https://github.com/deepseek-ai/deepseek-harness",
+      "latestVersion": "0.0.1-rc.1",
+      "license": "BSD-3-Clause",
       "categories": [
-        "devtools"
+        "integration"
       ],
       "repository": {
-        "url": "https://github.com/imsai-sh/awesome-deepseek-harness-plugins"
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "subdirectory": "packages/hooks/hooks-codex"
       },
       "package": {
         "registry": "npm",
-        "name": "dsh1024"
+        "name": "@deepseek-ai/dsh-hooks-codex"
       },
       "publisher": {
-        "name": "imsai-sh",
-        "url": "https://github.com/imsai-sh"
+        "name": "DeepSeek AI",
+        "url": "https://github.com/deepseek-ai"
       },
-      "updatedAt": "2026-12-01T05:56:27.000Z"
+      "updatedAt": "2026-08-10T19:41:59.198Z"
     }
   ],
   "page": {}
