@@ -6,14 +6,14 @@
 
 | 项目 | 值 |
 | --- | --- |
-| 构建时间 | 2026-12-03T04:05:49.515Z |
+| 构建时间 | 2026-12-04T04:05:50.788Z |
 | providerId | io.github.shenle-geleixiu.dsh-market-hub |
-| 目录 revision | sha256:7e652bf3efc73d9503bcb8eeaad1bcd34bed173ab41cbda91953e697e40ba0b7 |
+| 目录 revision | sha256:d456ed996bf23b8af9499efed301829c145407570c1c125152fc549dc68ddcfe |
 | manifest endpoint origin | https://dsh-market-hub.netlify.app |
 | 最终条目数 | **480**（目标 480，允许区间 200–600） |
 | 精选固定条目 | 80 |
 | 目录分类数 | 9 |
-| 构建耗时 | 43.6 s |
+| 构建耗时 | 45.3 s |
 | Node 版本 | v27.0.0-alpha.0.2.0 |
 | 抓取模式 | 在线抓取 |
 
@@ -21,18 +21,18 @@
 
 | 文件 | 大小 |
 | --- | --- |
-| dist/catalog.json | 682.3 KiB |
-| dist/catalog.mjs | 513.4 KiB |
+| dist/catalog.json | 680.4 KiB |
+| dist/catalog.mjs | 512.2 KiB |
 | dist/catalog-source.json | 887 B |
 | dist/catalog-source.static.json | 799 B |
-| dist/v1/plugins | 67.3 KiB |
+| dist/v1/plugins | 65.9 KiB |
 | dist/_headers | 416 B |
-| dist/worker.bundle.mjs | 529.9 KiB |
+| dist/worker.bundle.mjs | 528.7 KiB |
 | 合计 | 1.75 MiB |
 
 ### Cloudflare Dashboard 单文件 Worker
 
-- 单文件版本：dist/worker.bundle.mjs（529.9 KiB，上限 3 MiB）；
+- 单文件版本：dist/worker.bundle.mjs（528.7 KiB，上限 3 MiB）；
 - 用法：把该文件全文粘贴到 Cloudflare Dashboard -> Workers & Pages -> 选择或新建 Worker -> Edit code（Quick Edit）-> Deploy；
 - 文件内已内联目录数据与全部运行时，零 import / require，入口为 export default createWorkerHandler(catalog)；
 - 部署完成后 manifest URL 为 https://<worker>.<subdomain>.workers.dev/catalog-source.json，endpoint 由 new URL(request.url).origin 动态生成。
@@ -41,12 +41,12 @@
 
 | 来源 | 名称 | 状态 | 请求数 | 原始条目 | 归一化条目 | 跳过 | 最终命中 | 独占 | 耗时 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| curated | 人工精选清单 | ok | 91 | 0 | 92 | 0 | 80 | 80 | 28.5 s |
-| 1024store | DSH 1024Store | ok | 4 | 800 | 800 | 0 | 235 | 199 | 3.3 s |
-| dshfind | dshfind | ok | 6 | 600 | 600 | 0 | 68 | 54 | 2.5 s |
-| npm-search | npm registry 搜索 | ok | 4 | 1000 | 999 | 1 | 214 | 92 | 3.3 s |
-| dsh-so | dsh.so 市场索引 | ok | 1 | 16542 | 16542 | 0 | 236 | 26 | 3.0 s |
-| dsh-plugin-catalog | dsh-plugin-catalog 索引 | ok | 1 | 7513 | 7513 | 0 | 127 | 29 | 1.4 s |
+| curated | 人工精选清单 | ok | 91 | 0 | 92 | 0 | 80 | 80 | 28.9 s |
+| 1024store | DSH 1024Store | ok | 4 | 800 | 800 | 0 | 230 | 194 | 3.5 s |
+| dshfind | dshfind | ok | 6 | 600 | 600 | 0 | 69 | 55 | 3.8 s |
+| npm-search | npm registry 搜索 | ok | 4 | 1000 | 999 | 1 | 211 | 90 | 3.0 s |
+| dsh-so | dsh.so 市场索引 | ok | 1 | 16542 | 16542 | 0 | 237 | 28 | 2.7 s |
+| dsh-plugin-catalog | dsh-plugin-catalog 索引 | ok | 1 | 7585 | 7585 | 0 | 118 | 33 | 1.4 s |
 
 「最终命中」表示最终目录里至少带该来源标记的条目数（多来源条目会重复计数），「独占」按精选 > 1024Store > dshfind > npm-search 的优先级取主来源。
 
@@ -55,10 +55,10 @@
 | 指标 | 值 |
 | --- | --- |
 | 归一化候选总数 | 3077 |
-| 去重后合并条目 | 2078 |
-| 去重丢弃（重复条目） | 999 |
+| 去重后合并条目 | 2095 |
+| 去重丢弃（重复条目） | 982 |
 | 归一化跳过（缺身份/文本非法等） | 1 |
-| 上游候选裁剪（官方核心库过滤 + format-1 索引取子集） | 23469 |
+| 上游候选裁剪（官方核心库过滤 + format-1 索引取子集） | 23541 |
 
 归一化跳过原因：
 
@@ -68,24 +68,24 @@
 
 | 分类 ID | 名称 | 条目数 |
 | --- | --- | --- |
-| ui | 界面与交互 | 114 |
+| ui | 界面与交互 | 113 |
 | skill | 技能包 | 48 |
-| memory | 记忆与上下文 | 90 |
-| mcp | MCP 连接 | 17 |
-| devtools | 开发与运行时 | 172 |
-| integration | 外部集成 | 104 |
-| theme | 主题与外观 | 34 |
-| productivity | 效率与工作流 | 132 |
-| other | 其他 | 20 |
+| memory | 记忆与上下文 | 87 |
+| mcp | MCP 连接 | 16 |
+| devtools | 开发与运行时 | 164 |
+| integration | 外部集成 | 103 |
+| theme | 主题与外观 | 35 |
+| productivity | 效率与工作流 | 134 |
+| other | 其他 | 29 |
 
 ## 抓取细节与错误
 
 - curated：文件：data/curated.json 35 条，research/curated-plugins.json 57 条。npm latest 刷新：91 成功 / 0 失败。
 - 1024store：分页：第1页 200 条，第2页 200 条，第3页 200 条，第4页 200 条（上游声明共 14272 条）。
-- dshfind：查询：MCP=100/1090，记忆=100/964，技能=100/1442，主题=100/606，工作流=100/315，插件=100/8705。
-- npm-search：查询：keywords:dsh-plugin=250/18607，keywords:deepseek-harness=250/20703，keywords:dsh=250/21072，官方 @deepseek-ai 系列=250/218277。
+- dshfind：查询：MCP=100/1096，记忆=100/968，技能=100/1441，主题=100/608，工作流=100/316，插件=100/8719。
+- npm-search：查询：keywords:dsh-plugin=250/18741，keywords:deepseek-harness=250/20840，keywords:dsh=250/21246，官方 @deepseek-ai 系列=250/219205。
 - dsh-so：分页：第1页 16542 条（上游声明共 16542 条）。
-- dsh-plugin-catalog：分页：第1页 7513 条（上游声明共 7513 条）。
+- dsh-plugin-catalog：分页：第1页 7585 条（上游声明共 7585 条）。
 
 ## 静态快照与已知限制
 
